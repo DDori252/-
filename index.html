@@ -126,8 +126,19 @@
     .about-copy p { margin: 0 0 17px; }
     .skill-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
     .skill { background: var(--sage-pale); color: var(--sage-dark); padding: 8px 13px; border-radius: 999px; font-size: 11px; font-weight: 700; }
-    .profile-line { display: flex; gap: 15px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
-    .profile-line b { width: 95px; flex: 0 0 95px; color: var(--muted); font-size: 11px; letter-spacing: .04em; }
+    .about-subhead { margin-top: 27px; padding-bottom: 10px; border-bottom: 1px solid var(--line); color: var(--sage-dark); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+    .education-list { display: grid; gap: 0; }
+    .education-item { display: grid; grid-template-columns: 145px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .education-date { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .education-item strong, .education-item span { display: block; }
+    .education-item strong { color: var(--ink); font-size: 13px; }
+    .education-item div span { margin-top: 2px; color: var(--muted); font-size: 12px; }
+    .skills-heading { margin-top: 24px; }
+    .skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 14px; }
+    .skill-group { padding: 13px 14px; background: rgba(255,254,250,.72); border: 1px solid var(--line); border-radius: 10px; }
+    .skill-group b { display: block; margin-bottom: 6px; color: var(--sage-dark); font-size: 9px; letter-spacing: .1em; }
+    .skill-group span { display: block; color: #555a50; font-size: 12px; line-height: 1.7; }
+    .skill-group em { color: var(--muted); font-size: 10px; font-style: normal; }
     .contact { background: #e9eee4; border-radius: 22px; padding: 48px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .contact h2 { font-size: clamp(30px, 4vw, 42px); }
     .contact p { color: #626b5b; font-size: 13px; margin: 12px 0 0; }
@@ -155,6 +166,8 @@
       .project-visual { aspect-ratio: 16 / 9; }
       .about-grid { grid-template-columns: 1fr; gap: 26px; }
       .about-intro { font-size: 22px; }
+      .education-item { grid-template-columns: 118px 1fr; gap: 10px; }
+      .skill-groups { grid-template-columns: 1fr; gap: 8px; }
       .contact { padding: 32px 25px; display: block; }
       .contact .email { margin-top: 24px; }
       footer { gap: 10px; flex-direction: column; }
@@ -199,7 +212,7 @@
               <span class="visual-label">FORMAT · CASTING</span><img class="project-thumb" src="avatar-intro.jpg" alt="아바타 소개팅 썸네일">
             </div>
             <div class="project-body">
-              <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">03</span></div>
+              <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">01</span></div>
               <h3>아바타 소개팅</h3>
               <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
               <p class="project-desc">외부 참여자를 섭외하고, 아바타 소개팅의 진행 흐름과 질문을 구성했습니다.</p>
@@ -216,7 +229,7 @@
               <span class="visual-label">STORY · SCRIPT</span><img class="project-thumb" src="division-film.jpg" alt="디비전 영화제 썸네일">
             </div>
             <div class="project-body">
-              <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">01</span></div>
+              <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">02</span></div>
               <h3>디비전 영화제</h3>
               <div class="role">스토리 구성 · 메인 각본 집필</div>
               <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 이야기와 대본을 작성했습니다.</p>
@@ -233,7 +246,7 @@
               <span class="visual-label">VLOG · PRODUCTION</span><img class="project-thumb" src="hangang-vlog.jpg" alt="한강 브이로그 썸네일">
             </div>
             <div class="project-body">
-              <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">02</span></div>
+              <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">03</span></div>
               <h3>디비전 뭐해 브이로그</h3>
               <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
               <p class="project-desc">동아리의 일상을 담은 한강 브이로그를 기획하고 촬영부터 편집, 업로드까지 진행했습니다.</p>
@@ -254,7 +267,7 @@
               <h3>다트립</h3>
               <div class="role">출연 · 미션 수행 · 현장 리액션</div>
               <p class="project-desc">PD가 제시한 미션을 수행하고, 리액션과 애드리브로 출연자 간 호흡과 장면의 재미를 더했습니다.</p>
-              <div class="project-meta"><span class="chip">조회수 102회</span><span class="chip">예능 콘텐츠</span></div>
+              <div class="project-meta"><span class="chip">12명 참여</span><span class="chip">조회수 102회</span><span class="chip">예능 콘텐츠</span></div>
               <details class="project-detail">
                 <summary>세부 기여 내용</summary>
                 <div class="detail-content"><strong>직접 수행</strong> 출연, 미션 수행, 출연자 간 대화와 리액션, 애드리브.<br><strong>현장 기여</strong> 촬영 흐름에 맞춰 상대방의 반응을 살피고 즉흥적으로 호흡을 맞췄습니다.</div>
@@ -282,9 +295,18 @@
           <div class="about-copy">
             <p>문예창작을 공부하며 인물과 이야기의 구조를 다졌고, 미디어앤아트테크놀로지 전공에서 아이디어를 영상과 디지털 콘텐츠로 구현하는 경험을 쌓았습니다.</p>
             <p>인물의 성격과 관계에서 출발해 사람들이 몰입할 만한 이야기를 만드는 데 관심이 있습니다. 각본 집필과 콘텐츠 기획·제작 경험을 바탕으로, 기획 의도를 실제 결과물로 연결하는 역량을 키우고 있습니다.</p>
-            <div class="profile-line"><b>EDUCATION</b><span>명지대학교 미디어앤아트테크놀로지학과</span></div>
-            <div class="profile-line"><b>BACKGROUND</b><span>문예창작 전공 · 스토리 및 시나리오 창작</span></div>
-            <div class="profile-line"><b>TOOLS</b><span>Adobe Premiere Pro · Figma</span></div>
+            <div class="about-subhead">EDUCATION</div>
+            <div class="education-list">
+              <div class="education-item"><span class="education-date">2025.03 — 2027.02</span><div><strong>명지대학교</strong><span>미디어앤아트테크놀로지학과 · 졸업 예정</span></div></div>
+              <div class="education-item"><span class="education-date">2020.03 — 2025.02</span><div><strong>명지전문대학</strong><span>문예창작학과 · 졸업</span></div></div>
+            </div>
+            <div class="about-subhead skills-heading">SKILLS &amp; CERTIFICATION</div>
+            <div class="skill-groups">
+              <div class="skill-group"><b>STORY &amp; PLANNING</b><span>스토리 구성 · 각본 집필 · 콘텐츠 기획</span></div>
+              <div class="skill-group"><b>VIDEO &amp; DESIGN</b><span>Premiere Pro <em>중급</em> · After Effects <em>초급</em> · Figma</span></div>
+              <div class="skill-group"><b>DOCUMENT</b><span>한글(HWP) <em>중급</em> · PowerPoint <em>중급</em></span></div>
+              <div class="skill-group"><b>CERTIFICATE</b><span>멀티미디어콘텐츠제작전문가</span></div>
+            </div>
           </div>
         </div>
       </div>
