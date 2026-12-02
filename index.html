@@ -82,28 +82,41 @@
     }
     .project:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(40,48,34,.07); }
     .project-visual {
-      min-height: 185px; display: flex; align-items: center; justify-content: center;
-      position: relative; background: var(--sage-pale); overflow: hidden;
+      height: auto; aspect-ratio: 16 / 9; position: relative;
+      background: #e9eee4; overflow: hidden;
     }
-    .project:nth-child(2) .project-visual { background: #f0eee5; }
-    .project:nth-child(3) .project-visual { background: #edf0ed; }
-    .project:nth-child(4) .project-visual { background: #f1ece8; }
-    .visual-emoji { font-size: 66px; filter: saturate(.78); position: relative; z-index: 1; }
+    .project-thumb {
+      display: block; width: 100%; height: 100%; object-fit: cover;
+      object-position: center; transition: transform .35s ease;
+    }
+    .project:hover .project-thumb { transform: scale(1.025); }
     .visual-label {
-      position: absolute; left: 22px; top: 18px; color: rgba(37,40,32,.52);
-      font-size: 10px; font-weight: 800; letter-spacing: .16em;
+      position: absolute; z-index: 2; left: 16px; top: 15px;
+      padding: 6px 9px; border-radius: 4px;
+      color: #fff; background: rgba(28,34,27,.68);
+      font-size: 9px; font-weight: 800; letter-spacing: .12em;
     }
-    .visual-shape { position: absolute; width: 150px; height: 150px; border: 1px solid rgba(82,102,75,.18); border-radius: 50%; }
-    .visual-shape::before, .visual-shape::after { content: ""; position: absolute; border: 1px solid rgba(82,102,75,.15); border-radius: 50%; }
-    .visual-shape::before { inset: 15px; }
-    .visual-shape::after { inset: 31px; }
     .project-body { padding: 25px 26px 24px; }
     .project-top { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
     .project-type { color: var(--sage-dark); font-size: 10px; font-weight: 800; letter-spacing: .11em; }
     .project-number { color: #a5a99e; font-family: var(--serif); font-size: 13px; }
     h3 { margin: 10px 0 9px; font-size: 23px; letter-spacing: -.055em; }
-    .role { color: var(--muted); font-size: 12px; font-weight: 600; margin-bottom: 15px; }
-    .project-desc { margin: 0; font-size: 14px; line-height: 1.8; color: #4d5148; }
+    .role {
+      display: inline-flex; margin: 0 0 14px; padding: 6px 10px;
+      border-radius: 5px; background: var(--sage-pale); color: var(--sage-dark);
+      font-size: 12px; font-weight: 800; letter-spacing: -.02em;
+    }
+    .project-desc { margin: 0; font-size: 13px; line-height: 1.85; color: #4d5148; }
+    .project-contribution {
+      display: flex; gap: 10px; align-items: flex-start;
+      margin-top: 16px; padding: 13px 14px; border-left: 2px solid #9caf90;
+      background: #f8f9f5; font-size: 12px; line-height: 1.65;
+    }
+    .project-contribution b {
+      flex: 0 0 auto; color: var(--sage-dark); font-size: 10px;
+      letter-spacing: .05em; padding-top: 1px;
+    }
+    .project-contribution span { color: #454b40; font-weight: 600; }
     .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
     .chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: 10px; color: var(--muted); }
     .project-detail { margin-top: 19px; border-top: 1px solid var(--line); padding-top: 15px; }
@@ -144,7 +157,7 @@
       .section-head { display: block; }
       .section-note { margin-top: 12px; }
       .project-grid { grid-template-columns: 1fr; gap: 15px; }
-      .project-visual { min-height: 155px; }
+      .project-visual { aspect-ratio: 16 / 9; }
       .about-grid { grid-template-columns: 1fr; gap: 26px; }
       .about-intro { font-size: 22px; }
       .contact { padding: 32px 25px; display: block; }
@@ -181,56 +194,20 @@
             <div class="section-kicker">01 / SELECTED WORKS</div>
             <h2>기획하고, 만들고, 전달한 것들.</h2>
           </div>
-          <p class="section-note">스토리 구성부터 영상 콘텐츠 제작까지, 각 프로젝트에서 맡은 역할과 기여를 중심으로 정리했습니다.</p>
+          <p class="section-note">프로젝트마다 담당 역할과 직접 기여한 업무, 결과를 빠르게 확인할 수 있도록 정리했습니다.</p>
         </div>
 
         <div class="project-grid">
           <article class="project">
             <div class="project-visual">
-              <span class="visual-label">STORY · SCRIPT</span><span class="visual-shape"></span>
-              <span class="visual-emoji" aria-hidden="true">🎬</span>
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">01</span></div>
-              <h3>디비전 영화제</h3>
-              <div class="role">메인 각본 · 스토리 구성</div>
-              <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 전체 이야기와 메인 대본을 작성했습니다. 보조 작가가 작성한 일부 장면을 전체 흐름에 맞게 수정해 완성도를 높였습니다.</p>
-              <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">각본</span><span class="chip">YouTube</span><span class="chip">조회수 435회</span></div>
-              <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>기획 방향</strong> 설정의 특성을 활용해 인물 간 관계와 상황에서 웃음과 갈등이 발생하도록 이야기의 흐름을 구성했습니다.<br><strong>담당 업무</strong> 전체 스토리 구성, 메인 대본 작성, 일부 장면 수정 및 흐름 정리.</div>
-              </details>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">VLOG · PRODUCTION</span><span class="visual-shape"></span>
-              <span class="visual-emoji" aria-hidden="true">📹</span>
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">02</span></div>
-              <h3>디비전 뭐해 브이로그</h3>
-              <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
-              <p class="project-desc">동아리의 일상을 담은 브이로그 콘텐츠를 기획하고 촬영 및 영상 편집을 담당했습니다. 완성한 영상을 동아리 유튜브 채널에 업로드했습니다.</p>
-              <div class="project-meta"><span class="chip">6명</span><span class="chip">Adobe Premiere Pro</span><span class="chip">조회수 61회</span></div>
-              <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>담당 업무</strong> 브이로그 콘텐츠 기획, 촬영, 영상 편집 및 업로드.<br><strong>제작 경험</strong> 아이디어를 영상 결과물로 구현하는 콘텐츠 제작 전 과정을 경험했습니다.</div>
-              </details>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">FORMAT · CASTING</span><span class="visual-shape"></span>
-              <span class="visual-emoji" aria-hidden="true">💬</span>
+              <span class="visual-label">FORMAT · CASTING</span><img class="project-thumb" src="avatar-intro.jpg" alt="아바타 소개팅 썸네일">
             </div>
             <div class="project-body">
               <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">03</span></div>
               <h3>아바타 소개팅</h3>
               <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
-              <p class="project-desc">아바타 소개팅 콘텐츠의 전체 진행 흐름을 기획하고 동아리 외부 참여자를 섭외했습니다. 질문을 준비하고 ‘지령자’ 역할로 참여해 콘텐츠 진행에 함께했습니다.</p>
+              <p class="project-desc">아바타 소개팅의 진행 흐름을 구상하고 동아리 외부 참여자를 직접 섭외했습니다. 질문을 준비하고 ‘지령자’로 출연해 콘텐츠 진행에도 참여했습니다.</p>
+              <div class="project-contribution"><b>MY ROLE</b><span>콘텐츠 포맷·진행 구성 · 외부 참여자 섭외 · 지령자 출연</span></div>
               <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">기획·섭외</span><span class="chip">조회수 188회</span></div>
               <details class="project-detail">
                 <summary>담당 역할 및 기여</summary>
@@ -241,14 +218,50 @@
 
           <article class="project">
             <div class="project-visual">
-              <span class="visual-label">ENTERTAINMENT · CAST</span><span class="visual-shape"></span>
-              <span class="visual-emoji" aria-hidden="true">🎤</span>
+              <span class="visual-label">STORY · SCRIPT</span><img class="project-thumb" src="division-film.jpg" alt="디비전 영화제 썸네일">
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">01</span></div>
+              <h3>디비전 영화제</h3>
+              <div class="role">메인 각본 · 스토리 구성</div>
+              <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 전체 이야기와 메인 대본을 작성했습니다. 보조 작가가 작성한 일부 장면을 전체 흐름에 맞게 수정했습니다.</p>
+              <div class="project-contribution"><b>MY ROLE</b><span>스토리 콘셉트 설정 · 메인 각본 집필 · 일부 장면 수정</span></div>
+              <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">각본</span><span class="chip">YouTube</span><span class="chip">조회수 435회</span></div>
+              <details class="project-detail">
+                <summary>담당 역할 및 기여</summary>
+                <div class="detail-content"><strong>기획 방향</strong> 설정의 특성을 활용해 인물 간 관계와 상황에서 웃음과 갈등이 발생하도록 이야기의 흐름을 구성했습니다.<br><strong>담당 업무</strong> 전체 스토리 구성, 메인 대본 작성, 일부 장면 수정 및 흐름 정리.</div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-visual">
+              <span class="visual-label">VLOG · PRODUCTION</span><img class="project-thumb" src="hangang-vlog.jpg" alt="한강 브이로그 썸네일">
+            </div>
+            <div class="project-body">
+              <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">02</span></div>
+              <h3>디비전 뭐해 브이로그</h3>
+              <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
+              <p class="project-desc">동아리의 일상을 담은 한강 브이로그를 기획하고 촬영부터 편집까지 진행해 유튜브 채널에 업로드했습니다.</p>
+              <div class="project-contribution"><b>MY ROLE</b><span>콘텐츠 기획 · 현장 촬영 · Premiere Pro 편집</span></div>
+              <div class="project-meta"><span class="chip">6명</span><span class="chip">Adobe Premiere Pro</span><span class="chip">조회수 61회</span></div>
+              <details class="project-detail">
+                <summary>담당 역할 및 기여</summary>
+                <div class="detail-content"><strong>담당 업무</strong> 브이로그 콘텐츠 기획, 촬영, 영상 편집 및 업로드.<br><strong>제작 경험</strong> 아이디어를 영상 결과물로 구현하는 콘텐츠 제작 전 과정을 경험했습니다.</div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-visual">
+              <span class="visual-label">ENTERTAINMENT · CAST</span><img class="project-thumb" src="dart-trip.jpg" alt="다트립 예능 콘텐츠 썸네일">
             </div>
             <div class="project-body">
               <div class="project-top"><span class="project-type">ON-CAMERA EXPERIENCE</span><span class="project-number">04</span></div>
-              <h3>디비전 예능 콘텐츠</h3>
+              <h3>다트립</h3>
               <div class="role">출연 · 미션 수행 · 현장 리액션</div>
-              <p class="project-desc">PD의 미션과 지시에 따라 콘텐츠에 출연하고, 다른 출연자와의 상호작용 및 애드리브로 장면의 흐름과 재미를 더했습니다.</p>
+              <p class="project-desc">PD가 제시하는 미션을 수행하며 출연자들과 호흡을 맞췄습니다. 현장 리액션과 애드리브로 장면의 흐름과 재미를 더했습니다.</p>
+              <div class="project-contribution"><b>MY ROLE</b><span>출연 · 미션 수행 · 리액션 및 애드리브</span></div>
               <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">출연</span><span class="chip">조회수 102회</span></div>
               <details class="project-detail">
                 <summary>담당 역할 및 기여</summary>
