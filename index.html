@@ -59,10 +59,13 @@
       background: linear-gradient(transparent 70%, #dce7d5 70%);
       padding: 0 .035em .07em;
     }
-    .project-desc { font-size: 15px; line-height: 1.9; }
+    .project-desc { font-size: 14px; line-height: 1.75; }
     .role { font-size: 13px; }
     .section-note { font-size: 14px; line-height: 1.8; }
     .about-copy { font-size: 15px; }
+    .portfolio-highlights { display:flex; flex-wrap:wrap; gap:10px; margin-top:34px; }
+    .portfolio-highlights span { padding:9px 14px; border:1px solid var(--line); border-radius:999px; color:#596451; background:rgba(255,254,250,.72); font-size:12px; font-weight:700; }
+    .portfolio-highlights b { color:var(--sage-dark); margin-right:5px; }
     .hero-sub { margin-top: 30px; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .12em; }
     .hero-mark {
       position: absolute; right: 7%; top: 150px; width: 150px; height: 150px;
@@ -96,30 +99,20 @@
       color: #fff; background: rgba(28,34,27,.68);
       font-size: 9px; font-weight: 800; letter-spacing: .12em;
     }
-    .project-body { padding: 25px 26px 24px; }
+    .project-body { padding: 22px 24px 22px; }
     .project-top { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
     .project-type { color: var(--sage-dark); font-size: 10px; font-weight: 800; letter-spacing: .11em; }
     .project-number { color: #a5a99e; font-family: var(--serif); font-size: 13px; }
     h3 { margin: 10px 0 9px; font-size: 23px; letter-spacing: -.055em; }
     .role {
-      display: inline-flex; margin: 0 0 14px; padding: 6px 10px;
+      display: inline-flex; margin: 0 0 12px; padding: 6px 10px;
       border-radius: 5px; background: var(--sage-pale); color: var(--sage-dark);
       font-size: 12px; font-weight: 800; letter-spacing: -.02em;
     }
-    .project-desc { margin: 0; font-size: 13px; line-height: 1.85; color: #4d5148; }
-    .project-contribution {
-      display: flex; gap: 10px; align-items: flex-start;
-      margin-top: 16px; padding: 13px 14px; border-left: 2px solid #9caf90;
-      background: #f8f9f5; font-size: 12px; line-height: 1.65;
-    }
-    .project-contribution b {
-      flex: 0 0 auto; color: var(--sage-dark); font-size: 10px;
-      letter-spacing: .05em; padding-top: 1px;
-    }
-    .project-contribution span { color: #454b40; font-weight: 600; }
-    .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .project-desc { margin: 0; min-height: 50px; font-size: 13px; line-height: 1.8; color: #4d5148; }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
     .chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: 10px; color: var(--muted); }
-    .project-detail { margin-top: 19px; border-top: 1px solid var(--line); padding-top: 15px; }
+    .project-detail { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 13px; }
     .project-detail summary { cursor: pointer; list-style: none; color: var(--sage-dark); font-size: 12px; font-weight: 700; }
     .project-detail summary::-webkit-details-marker { display: none; }
     .project-detail summary::after { content: "+"; float: right; font-size: 17px; line-height: 1; }
@@ -153,6 +146,8 @@
       .hero-mark::after { inset: 7px; }
       .hero-copy { max-width: 100%; font-size: clamp(23px, 6vw, 30px); line-height: 1.65; }
       .hero-sub { max-width: 260px; font-size: 10px; line-height: 1.8; letter-spacing: .08em; }
+      .portfolio-highlights { gap:7px; margin-top:25px; }
+      .portfolio-highlights span { padding:8px 11px; font-size:11px; }
       section { padding: 60px 0; }
       .section-head { display: block; }
       .section-note { margin-top: 12px; }
@@ -184,6 +179,7 @@
       <h1>윤지희</h1>
       <p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장하고,<br>사람들의 흥미를 이끄는 <strong>콘텐츠를 기획합니다.</strong></p>
       <p class="hero-sub">CHARACTER IP · STORYTELLING · CONTENT PLANNING</p>
+      <div class="portfolio-highlights"><span><b>STORY</b> 메인 각본·스토리 구성</span><span><b>PLANNING</b> 콘텐츠 기획·섭외</span><span><b>PRODUCTION</b> 촬영·편집·출연</span></div>
       <div class="hero-mark" aria-hidden="true">✳</div>
     </div>
 
@@ -194,7 +190,7 @@
             <div class="section-kicker">01 / SELECTED WORKS</div>
             <h2>기획하고, 만들고, 전달한 것들.</h2>
           </div>
-          <p class="section-note">프로젝트마다 담당 역할과 직접 기여한 업무, 결과를 빠르게 확인할 수 있도록 정리했습니다.</p>
+          <p class="section-note">담당한 역할과 결과물을 중심으로 정리했습니다. 세부 업무는 각 프로젝트를 열어 확인할 수 있습니다.</p>
         </div>
 
         <div class="project-grid">
@@ -206,12 +202,11 @@
               <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">03</span></div>
               <h3>아바타 소개팅</h3>
               <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
-              <p class="project-desc">아바타 소개팅의 진행 흐름을 구상하고 동아리 외부 참여자를 직접 섭외했습니다. 질문을 준비하고 ‘지령자’로 출연해 콘텐츠 진행에도 참여했습니다.</p>
-              <div class="project-contribution"><b>MY ROLE</b><span>콘텐츠 포맷·진행 구성 · 외부 참여자 섭외 · 지령자 출연</span></div>
-              <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">기획·섭외</span><span class="chip">조회수 188회</span></div>
+              <p class="project-desc">외부 참여자를 섭외하고, 아바타 소개팅의 진행 흐름과 질문을 구성했습니다.</p>
+              <div class="project-meta"><span class="chip">8명 참여</span><span class="chip">조회수 188회</span></div>
               <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>담당 업무</strong> 전체 콘텐츠 흐름 구성, 외부 참여자 섭외, 질문 준비, 지령자 역할 수행.<br><strong>기획 관점</strong> 참여자 간 상호작용이 자연스럽게 이어지도록 진행 요소를 구성했습니다.</div>
+                <summary>세부 기여 내용</summary>
+                <div class="detail-content"><strong>기획·진행</strong> 참여자 간 상호작용이 자연스럽게 이어지도록 콘텐츠 포맷과 진행 흐름을 구성했습니다.<br><strong>직접 수행</strong> 동아리 외부 참여자 섭외, 질문 준비, ‘지령자’ 역할로 출연.</div>
               </details>
             </div>
           </article>
@@ -223,13 +218,12 @@
             <div class="project-body">
               <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">01</span></div>
               <h3>디비전 영화제</h3>
-              <div class="role">메인 각본 · 스토리 구성</div>
-              <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 전체 이야기와 메인 대본을 작성했습니다. 보조 작가가 작성한 일부 장면을 전체 흐름에 맞게 수정했습니다.</p>
-              <div class="project-contribution"><b>MY ROLE</b><span>스토리 콘셉트 설정 · 메인 각본 집필 · 일부 장면 수정</span></div>
-              <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">각본</span><span class="chip">YouTube</span><span class="chip">조회수 435회</span></div>
+              <div class="role">스토리 구성 · 메인 각본 집필</div>
+              <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 이야기와 대본을 작성했습니다.</p>
+              <div class="project-meta"><span class="chip">10명 참여</span><span class="chip">조회수 435회</span></div>
               <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>기획 방향</strong> 설정의 특성을 활용해 인물 간 관계와 상황에서 웃음과 갈등이 발생하도록 이야기의 흐름을 구성했습니다.<br><strong>담당 업무</strong> 전체 스토리 구성, 메인 대본 작성, 일부 장면 수정 및 흐름 정리.</div>
+                <summary>세부 기여 내용</summary>
+                <div class="detail-content"><strong>기획·집필</strong> 핵심 설정을 바탕으로 인물 관계와 사건의 흐름을 구성하고 메인 각본을 집필했습니다.<br><strong>수정·보완</strong> 보조 작가가 작성한 일부 장면을 전체 이야기의 흐름과 톤에 맞게 수정했습니다.</div>
               </details>
             </div>
           </article>
@@ -242,12 +236,11 @@
               <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">02</span></div>
               <h3>디비전 뭐해 브이로그</h3>
               <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
-              <p class="project-desc">동아리의 일상을 담은 한강 브이로그를 기획하고 촬영부터 편집까지 진행해 유튜브 채널에 업로드했습니다.</p>
-              <div class="project-contribution"><b>MY ROLE</b><span>콘텐츠 기획 · 현장 촬영 · Premiere Pro 편집</span></div>
-              <div class="project-meta"><span class="chip">6명</span><span class="chip">Adobe Premiere Pro</span><span class="chip">조회수 61회</span></div>
+              <p class="project-desc">동아리의 일상을 담은 한강 브이로그를 기획하고 촬영부터 편집, 업로드까지 진행했습니다.</p>
+              <div class="project-meta"><span class="chip">6명 참여</span><span class="chip">조회수 61회</span><span class="chip">Premiere Pro</span></div>
               <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>담당 업무</strong> 브이로그 콘텐츠 기획, 촬영, 영상 편집 및 업로드.<br><strong>제작 경험</strong> 아이디어를 영상 결과물로 구현하는 콘텐츠 제작 전 과정을 경험했습니다.</div>
+                <summary>세부 기여 내용</summary>
+                <div class="detail-content"><strong>직접 수행</strong> 브이로그 기획, 현장 촬영, Adobe Premiere Pro를 활용한 편집 및 유튜브 업로드.<br><strong>제작 경험</strong> 아이디어를 영상 결과물로 구현하는 제작 전 과정을 경험했습니다.</div>
               </details>
             </div>
           </article>
@@ -260,12 +253,11 @@
               <div class="project-top"><span class="project-type">ON-CAMERA EXPERIENCE</span><span class="project-number">04</span></div>
               <h3>다트립</h3>
               <div class="role">출연 · 미션 수행 · 현장 리액션</div>
-              <p class="project-desc">PD가 제시하는 미션을 수행하며 출연자들과 호흡을 맞췄습니다. 현장 리액션과 애드리브로 장면의 흐름과 재미를 더했습니다.</p>
-              <div class="project-contribution"><b>MY ROLE</b><span>출연 · 미션 수행 · 리액션 및 애드리브</span></div>
-              <div class="project-meta"><span class="chip">팀 프로젝트</span><span class="chip">출연</span><span class="chip">조회수 102회</span></div>
+              <p class="project-desc">PD가 제시한 미션을 수행하고, 리액션과 애드리브로 출연자 간 호흡과 장면의 재미를 더했습니다.</p>
+              <div class="project-meta"><span class="chip">조회수 102회</span><span class="chip">예능 콘텐츠</span></div>
               <details class="project-detail">
-                <summary>담당 역할 및 기여</summary>
-                <div class="detail-content"><strong>담당 업무</strong> 출연, 미션 수행, 출연자 간 대화와 리액션, 애드리브.<br><strong>경험</strong> 촬영 현장에서 상대방의 반응을 살피고 즉흥적으로 호흡을 맞추는 경험을 쌓았습니다.</div>
+                <summary>세부 기여 내용</summary>
+                <div class="detail-content"><strong>직접 수행</strong> 출연, 미션 수행, 출연자 간 대화와 리액션, 애드리브.<br><strong>현장 기여</strong> 촬영 흐름에 맞춰 상대방의 반응을 살피고 즉흥적으로 호흡을 맞췄습니다.</div>
               </details>
             </div>
           </article>
@@ -288,9 +280,8 @@
             </div>
           </div>
           <div class="about-copy">
-            <p>문예창작을 통해 소설과 시나리오 등 이야기의 구조와 인물을 고민했고, 미디어앤아트테크놀로지 전공에서 아이디어를 영상과 디지털 매체로 구현하는 경험을 쌓았습니다.</p>
-            <p>캐릭터의 외형뿐 아니라 성격과 관계, 세계관에서 비롯되는 고유한 매력을 중요하게 생각합니다. 인물의 특징이 이야기 속에서 자연스럽게 드러나고, 이를 접한 사람들이 작품과 캐릭터에 흥미를 느끼도록 만드는 기획에 관심이 있습니다.</p>
-            <p>각본 작성과 영상 콘텐츠 기획·제작 경험을 바탕으로, 이야기를 구상하는 단계부터 실제 결과물로 전달하는 과정까지 폭넓게 이해하는 기획자로 성장하고자 합니다.</p>
+            <p>문예창작을 공부하며 인물과 이야기의 구조를 다졌고, 미디어앤아트테크놀로지 전공에서 아이디어를 영상과 디지털 콘텐츠로 구현하는 경험을 쌓았습니다.</p>
+            <p>인물의 성격과 관계에서 출발해 사람들이 몰입할 만한 이야기를 만드는 데 관심이 있습니다. 각본 집필과 콘텐츠 기획·제작 경험을 바탕으로, 기획 의도를 실제 결과물로 연결하는 역량을 키우고 있습니다.</p>
             <div class="profile-line"><b>EDUCATION</b><span>명지대학교 미디어앤아트테크놀로지학과</span></div>
             <div class="profile-line"><b>BACKGROUND</b><span>문예창작 전공 · 스토리 및 시나리오 창작</span></div>
             <div class="profile-line"><b>TOOLS</b><span>Adobe Premiere Pro · Figma</span></div>
