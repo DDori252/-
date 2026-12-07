@@ -214,6 +214,61 @@
       .contact .email { margin-top: 24px; }
       footer { gap: 10px; flex-direction: column; }
     }
+
+    /* Final evaluation upgrade: readability and contrast */
+    :root {
+      --ink: #222523;
+      --muted: #3B423D;
+      --line: #cfd3c9;
+      --sage-dark: #40533b;
+      --sage-pale: #e5eadf;
+    }
+    body { color: #222523; line-height: 1.65; }
+    .hero-target { margin: 0 0 16px; color: #222523; font-size: 16px; font-weight: 800; letter-spacing: -.025em; }
+    .hero-target span { color: #3B423D; font-weight: 600; }
+    .hero-copy { color: #222523; }
+    .hero-sub, .section-note, .about-copy, .education-date,
+    .education-item div span, .skill-group span, .skill-group em,
+    .creative-entry span, footer { color: #3B423D; }
+    .section-note { max-width: 470px; font-size: 15px; line-height: 1.75; }
+    .project-type, .project-detail summary, .section-kicker,
+    .about-subhead { color: #40533b; }
+    .project-desc { color: #222523; font-size: 15px; line-height: 1.75; }
+    .role { color: #263522; background: #e3eadc; border: 1px solid #b9c7b0; font-size: 13px; }
+    .chip { color: #303831; background: #f2f3ed; border: 1px solid #aeb7a8; font-size: 12px; font-weight: 650; padding: 5px 10px; }
+    .project-number { color: #3B423D; }
+    .detail-content { color: #303831; font-size: 15px; line-height: 1.75; }
+    .detail-content p { margin: 0 0 13px; }
+    .detail-content h4 { margin: 19px 0 8px; color: #354a31; font-size: 15px; font-weight: 800; }
+    .detail-content strong { color: #222523; }
+    .project-connection { padding: 13px 15px; background: #edf1e8; border-left: 3px solid #718765; border-radius: 4px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+    .project-link { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 9px 14px; border: 1px solid #64785a; border-radius: 6px; background: #edf1e8; color: #2e4029; font-size: 13px; font-weight: 800; transition: background .2s ease, color .2s ease; }
+    .project-link:hover { background: #52664b; color: #fff; }
+    .eco-detail ul { color: #303831; font-size: 15px; line-height: 1.75; }
+    .about-copy { font-size: 15px; line-height: 1.85; }
+    .education-date, .education-item div span { font-size: 13px; }
+    .skill-group span { font-size: 14px; }
+    .skill-group em { font-size: 12px; }
+    .portfolio-highlights span { color: #303831; border-color: #aeb7a8; font-size: 13px; }
+    .skill { color: #30402d; border: 1px solid #bac6b3; font-size: 13px; }
+    .contact p { color: #303831; font-size: 15px; }
+    .email { color: #30462d; font-size: 16px; }
+    .contact-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
+    .copy-email { border: 1px solid #64785a; border-radius: 6px; background: #f7f8f3; color: #2e4029; padding: 10px 14px; font: 700 13px var(--sans); cursor: pointer; }
+    .copy-email:hover { background: #dfe8d8; }
+    .copy-feedback { min-height: 18px; color: #30462d; font-size: 12px; font-weight: 700; }
+    @media (max-width: 760px) {
+      .hero-target { font-size: 14px; line-height: 1.6; }
+      .hero-target span { display: block; }
+      .section-note { font-size: 14px; }
+      .project-desc { font-size: 15px; }
+      .detail-content { font-size: 14px; }
+      .project-links { flex-direction: column; align-items: stretch; }
+      .project-link { width: 100%; }
+      .contact-actions { align-items: flex-start; }
+    }
+
   </style>
 </head>
 <body>
@@ -235,6 +290,7 @@
           <h1>윤지희</h1>
         </div>
         <div class="hero-intro">
+          <p class="hero-target">캐릭터 IP 콘텐츠 기획작가 <span>| Character IP Content Planner</span></p>
           <p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장해,<br>사람들이 캐릭터를 좋아할 이유를 만드는 <span class="highlight-phrase">콘텐츠를 기획</span>합니다.</p>
           <p class="hero-sub">CHARACTER IP · STORYTELLING · CONTENT PLANNING</p>
           <div class="portfolio-highlights"><span><b>STORY</b> 메인 각본·스토리 구성</span><span><b>PLANNING</b> 콘텐츠 기획·섭외</span><span><b>PRODUCTION</b> 촬영·편집·출연</span></div>
@@ -250,124 +306,153 @@
             <div class="section-kicker">01 / SELECTED WORKS</div>
             <h2>기획하고, 만들고, 전달한 것들.</h2>
           </div>
-          <p class="section-note">담당한 역할과 결과물을 중심으로 정리했습니다. 세부 업무는 각 프로젝트를 열어 확인할 수 있습니다.</p>
+          <p class="section-note">목표 직무인 ‘캐릭터 IP 콘텐츠 기획작가’에 필요한 ①스토리·세계관 설계, ②참여형 포맷 기획, ③IP 브랜딩 및 사용자 경험 설계, ④영상 구현 및 현장 호흡 역량을 입증하는 대표작 5점을 흐름에 따라 배치했습니다.</p>
         </div>
 
         <div class="project-grid">
 <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">FORMAT · CASTING</span><img class="project-thumb" src="avatar-intro.jpg" alt="아바타 소개팅 썸네일">
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">01</span></div>
-              <h3>아바타 소개팅</h3>
-              <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
-              <p class="project-desc">외부 참여자를 섭외하고, 아바타 소개팅의 진행 흐름과 질문을 구성했습니다.</p>
-              <div class="project-meta"><span class="chip">8명 참여</span><span class="chip">조회수 188회</span></div>
-              <details class="project-detail">
-                <summary>세부 기여 내용</summary>
-                <div class="detail-content"><strong>기획·진행</strong> 참여자 간 상호작용이 자연스럽게 이어지도록 콘텐츠 포맷과 진행 흐름을 구성했습니다.<br><strong>직접 수행</strong> 동아리 외부 참여자 섭외, 질문 준비, ‘지령자’ 역할로 출연.</div>
-              </details>
-            </div>
-          </article>
+  <div class="project-visual">
+    <span class="visual-label">FORMAT · CASTING</span>
+    <img class="project-thumb" src="avatar-intro.jpg" alt="아바타 소개팅 썸네일" loading="lazy">
+  </div>
+  <div class="project-body">
+    <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">01</span></div>
+    <h3>아바타 소개팅</h3>
+    <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
+    <p class="project-desc">외부 참여자를 섭외하고, ‘지령자’ 포맷과 질문을 설계해 낯선 출연자 사이의 관계성과 즉흥적인 재미를 끌어냈습니다.</p>
+    <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">8명 참여</span><span class="chip">조회수 188회</span><span class="chip">HWP</span></div>
+    <details class="project-detail">
+      <summary>세부 기여 내용</summary>
+      <div class="detail-content">
+        <h4>상황 및 문제</h4>
+        <p>초면인 외부 참여자들 사이의 어색함을 풀고, 시청자가 몰입할 수 있는 출연자별 캐릭터성과 관계성을 자연스럽게 끌어내야 했습니다.</p>
+        <h4>저의 역할과 실행</h4>
+        <p>저는 단순 질의응답만으로는 출연자들의 개성과 즉흥적인 반응을 충분히 보여주기 어렵다고 판단했습니다. 상황극 변수와 돌발 반응을 유도할 수 있도록 ‘지령자’ 포맷을 기획하고 질문 리스트를 구성했습니다. 또한 외부 출연자를 직접 섭외하고 지령자로 출연해 현장 텐션과 진행 흐름을 조율했습니다.</p>
+        <h4>결과 및 평가</h4>
+        <p>동아리 유튜브 채널 업로드 후 조회수 188회를 기록했습니다. 출연자 간 티키타카와 돌발 반응이 살아났다는 긍정적인 피드백을 얻었습니다.</p>
+        <div class="project-links"><a class="project-link" href="https://youtu.be/e-gYpsXrD9o?si=B9UHEs3xJIlAPwy4" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
+      </div>
+    </details>
+  </div>
+</article>
 <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">STORY · SCRIPT</span><img class="project-thumb" src="division-film.jpg" alt="디비전 영화제 썸네일">
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">02</span></div>
-              <h3>디비전 영화제</h3>
-              <div class="role">스토리 구성 · 메인 각본 집필</div>
-              <p class="project-desc">남녀 주인공의 몸이 바뀌는 설정을 바탕으로 로맨스 코미디의 이야기와 대본을 작성했습니다.</p>
-              <div class="project-meta"><span class="chip">10명 참여</span><span class="chip">조회수 435회</span></div>
-              <details class="project-detail">
-                <summary>세부 기여 내용</summary>
-                <div class="detail-content"><strong>기획·집필</strong> 핵심 설정을 바탕으로 인물 관계와 사건의 흐름을 구성하고 메인 각본을 집필했습니다.<br><strong>수정·보완</strong> 보조 작가가 작성한 일부 장면을 전체 이야기의 흐름과 톤에 맞게 수정했습니다.</div>
-              </details>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">BRAND STRATEGY · UI/UX</span>
-              <img class="project-thumb" src="ecoshot-main.png" alt="EcoShot 모바일 앱 Figma 프로토타입 4개 화면" loading="lazy">
-            </div>
-            <div class="project-body">
-              <div class="project-top">
-                <span class="project-type">BRAND STRATEGY &amp; UI/UX DESIGN</span>
-                <span class="project-number">03</span>
-              </div>
-              <h3>EcoShot (에코샷)</h3>
-              <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div>
-              <p class="project-desc">재활용 마크 촬영으로 분리배출 방법을 안내하고, 수거일 알림과 리워드 시스템을 결합해 환경 실천을 쉽고 재미있는 습관으로 만드는 모바일 플랫폼을 기획·디자인했습니다.</p>
-              <div class="project-meta">
-                <span class="chip">1인 프로젝트</span>
-                <span class="chip">기여도 100%</span>
-                <span class="chip">Figma 프로토타입</span>
-              </div>
-              <details class="project-detail">
-                <summary>세부 기여 내용</summary>
-                <div class="detail-content eco-detail">
-                  <h4>01. 기획 배경 및 문제 정의</h4>
-                  <p><strong>타겟 및 페르소나</strong><br>분리배출 기준이 헷갈리고 수거일을 자주 놓치는 20~30대 1인 가구를 핵심 타겟으로 설정했습니다. 자취 대학생 김에코(24세)와 직장인 민수(31세)를 페르소나로 구체화했습니다.</p>
-                  <p><strong>핵심 해결 전략</strong><br>사용자의 귀찮음과 무관심을 해결 과제로 정의하고, 촬영 → 실천 → 보상 → 공유 → 습관으로 이어지는 직관적인 서비스 경험 흐름을 설계했습니다.</p>
-
-                  <h4>02. 5단계 브랜드 런칭 전략</h4>
-                  <p><strong>STEP 1. 시장 진입 및 포지셔닝</strong><br>기존 검색형 분리배출 앱과 차별화하기 위해 사용 편의성과 환경 실천의 지속성을 핵심 가치로 설정했습니다.</p>
-                  <p><strong>STEP 2. 브랜드 아이덴티티 구축</strong><br>“한 번의 샷으로, 환경이 달라진다”라는 슬로건을 설정하고 셔터 심볼 로고, Eco Green 컬러 시스템, Pretendard 서체를 적용했습니다.</p>
-                  <p><strong>STEP 3. 브랜드 인지도 확보</strong><br>릴스·쇼츠 기반 참여형 퀴즈 캠페인 ‘이거 재활용일까?’와 앱 설치 전환 퍼널을 기획했습니다. 첫 달 다운로드 10,000건, 전환율 15% 이상을 런칭 목표 KPI로 설정했습니다.</p>
-                  <p><strong>STEP 4. 브랜드 연상 및 커뮤니케이션</strong><br>‘분리배출? 야호’, ‘환경력 만렙 달성’ 등의 밈 커뮤니케이션을 활용해 유쾌하고 친근한 브랜드 톤앤매너를 구상했습니다.</p>
-                  <p><strong>STEP 5. 고객 충성도 및 서비스 확장</strong><br>적립한 Eco Point를 친환경 비누와 종량제 봉투로 교환하는 EcoCycle 순환 구조를 제안하고, LUSH 등 친환경 브랜드와의 제휴 모델을 구상했습니다.</p>
-
-                  <h4>03. UI/UX 설계 및 Figma 프로토타이핑</h4>
-                  <p><strong>프로토타입 제작</strong><br>총 28개 화면 규모의 미드·하이 피델리티 인터랙티브 프로토타입을 단독 제작했습니다.</p>
-                  <p><strong>주요 구현 화면</strong></p>
-                  <ul>
-                    <li>온보딩 및 브랜드 웰컴 화면</li>
-                    <li>수거일 D-Day 알림 및 포인트 현황 홈 대시보드</li>
-                    <li>AI 재활용 마크 촬영 및 재질별 분리배출 가이드</li>
-                    <li>HDPE 재질 정보 및 분리배출 방법 안내, 포인트 적립(+2P)</li>
-                    <li>커뮤니티 게시판 및 포인트 교환소(EcoCycle)</li>
-                  </ul>
-                  <p><strong>사용자 경험 설계</strong><br>촬영부터 분리배출 정보 확인, 포인트 적립과 친환경 제품 교환으로 이어지는 사용자 흐름을 구성하고 화면 간 인터랙션을 Figma 프로토타입으로 연결했습니다.</p>
-
-                  <a class="eco-figma-link" href="https://www.figma.com/design/mCCxqraQZJIKONZLOGjkPu/%EA%B8%B0%EB%A7%90?node-id=0-1&amp;t=1LWlqt9qupT6pwCr-1" target="_blank" rel="noopener noreferrer">Figma 프로토타입 보기 ↗</a>
-                </div>
-              </details>
-            </div>
-          </article>
+  <div class="project-visual">
+    <span class="visual-label">STORY · SCRIPT</span>
+    <img class="project-thumb" src="division-film.jpg" alt="디비전 영화제 출품작 썸네일" loading="lazy">
+  </div>
+  <div class="project-body">
+    <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">02</span></div>
+    <h3>디비전 영화제</h3>
+    <div class="role">스토리 구성 · 메인 각본 집필</div>
+    <p class="project-desc">남녀 주인공의 영혼이 바뀌는 로맨스 코미디의 인물 관계와 플롯을 설계하고, 캐릭터의 성격이 살아나도록 대사와 장면을 다듬었습니다.</p>
+    <div class="project-meta"><span class="chip">2025.09 – 2025.12</span><span class="chip">10명 참여</span><span class="chip">조회수 435회</span><span class="chip">HWP</span></div>
+    <details class="project-detail">
+      <summary>세부 기여 내용</summary>
+      <div class="detail-content">
+        <h4>상황 및 문제</h4>
+        <p>팀원들과 정한 ‘남녀 주인공 영혼 체인지’ 로맨스 코미디 콘셉트를 제한된 러닝타임 안에 개연성 있는 사건과 매력적인 캐릭터로 구현해야 했습니다.</p>
+        <h4>저의 역할과 실행</h4>
+        <p>저는 메인 각본가로서 전체 인물 관계와 플롯을 설계하고 대본을 집필했습니다. 보조작가가 작성한 일부 장면이 전체 톤앤매너와 어긋나는 부분을 발견해 캐릭터 성격이 일관되게 드러나도록 대사와 장면 흐름을 수정·보완했습니다. 예를 들어 동준의 몸에 들어간 예원이 짝사랑하던 동현의 땀 냄새에 환상이 깨지면서도 정체를 숨기려 안절부절못하는 S#19 장면을 통해 인물의 상황과 코미디를 함께 살렸습니다.</p>
+        <h4>결과 및 평가</h4>
+        <p>영화제에 작품을 출품했으며, 동아리 유튜브 채널에서 조회수 435회를 기록했습니다. 캐릭터 간 대비와 코미디 호흡이 잘 살아났다는 평가를 받았습니다.</p>
+        <div class="project-links">
+          <a class="project-link" href="./script-s19.pdf" target="_blank" rel="noopener noreferrer">메인 각본 발췌본 보기 (PDF) ↗</a>
+          <a class="project-link" href="https://youtu.be/jBv_4QR-tR4?si=SR9j9ctKsMCyVKc0" target="_blank" rel="noopener noreferrer">영화제 출품작 보기 ↗</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</article>
 <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">VLOG · PRODUCTION</span><img class="project-thumb" src="hangang-vlog.jpg" alt="한강 브이로그 썸네일">
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">04</span></div>
-              <h3>디비전 뭐해 브이로그</h3>
-              <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
-              <p class="project-desc">동아리의 일상을 담은 한강 브이로그를 기획하고 촬영부터 편집, 업로드까지 진행했습니다.</p>
-              <div class="project-meta"><span class="chip">6명 참여</span><span class="chip">조회수 61회</span><span class="chip">Premiere Pro</span></div>
-              <details class="project-detail">
-                <summary>세부 기여 내용</summary>
-                <div class="detail-content"><strong>직접 수행</strong> 브이로그 기획, 현장 촬영, Adobe Premiere Pro를 활용한 편집 및 유튜브 업로드.<br><strong>제작 경험</strong> 아이디어를 영상 결과물로 구현하는 제작 전 과정을 경험했습니다.</div>
-              </details>
-            </div>
-          </article>
+  <div class="project-visual">
+    <span class="visual-label">BRAND STRATEGY · UI/UX</span>
+    <img class="project-thumb" src="./ecoshot-main.png" alt="EcoShot 모바일 앱 Figma 프로토타입 4개 화면" loading="lazy">
+  </div>
+  <div class="project-body">
+    <div class="project-top"><span class="project-type">BRAND STRATEGY &amp; UI/UX DESIGN</span><span class="project-number">03</span></div>
+    <h3>EcoShot (에코샷)</h3>
+    <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div>
+    <p class="project-desc">재활용 마크 촬영을 통한 분리배출 안내부터 포인트 적립과 친환경 교환 시스템까지, 환경 실천을 쉽고 재미있는 습관으로 연결하는 모바일 플랫폼을 기획·디자인했습니다.</p>
+    <div class="project-meta"><span class="chip">2025.09 – 2026.10</span><span class="chip">1인 프로젝트</span><span class="chip">기여도 100%</span><span class="chip">Figma</span></div>
+    <details class="project-detail">
+      <summary>세부 기여 내용</summary>
+      <div class="detail-content eco-detail">
+        <p class="project-connection"><strong>직무 연결 포인트</strong><br>타겟 페르소나(자취 대학생 김에코, 24세 / 직장인 민수, 31세)를 설정하고, 브랜드 스토리텔링과 서비스 세계관을 설계해 사용자가 지속적으로 참여할 이유를 만드는 경험을 기획했습니다.</p>
+        <h4>01. 기획 배경 및 문제 정의</h4>
+        <p><strong>타겟 및 페르소나</strong><br>분리배출 기준이 헷갈리고 수거일을 자주 놓치는 20~30대 1인 가구를 핵심 타겟으로 설정했습니다. 자취 대학생 김에코(24세)와 직장인 민수(31세)를 페르소나로 구체화했습니다.</p>
+        <p><strong>핵심 해결 전략</strong><br>사용자의 귀찮음과 무관심을 해결 과제로 정의하고, 촬영 → 실천 → 보상 → 공유 → 습관으로 이어지는 직관적인 서비스 경험 흐름을 설계했습니다.</p>
+        <h4>02. 5단계 브랜드 런칭 전략</h4>
+        <p><strong>STEP 1. 시장 진입 및 포지셔닝</strong><br>기존 검색형 분리배출 앱과 차별화하기 위해 사용 편의성과 환경 실천의 지속성을 핵심 가치로 설정했습니다.</p>
+        <p><strong>STEP 2. 브랜드 아이덴티티 구축</strong><br>“한 번의 샷으로, 환경이 달라진다”라는 슬로건을 설정하고 셔터 심볼 로고, Eco Green 컬러 시스템, Pretendard 서체를 적용했습니다.</p>
+        <p><strong>STEP 3. 브랜드 인지도 확보</strong><br>릴스·쇼츠 기반 참여형 퀴즈 캠페인 ‘이거 재활용일까?’와 앱 설치 전환 퍼널을 기획했습니다. 첫 달 다운로드 10,000건, 전환율 15% 이상을 런칭 목표 KPI로 설정했습니다.</p>
+        <p><strong>STEP 4. 브랜드 연상 및 커뮤니케이션</strong><br>‘분리배출? 야호’, ‘환경력 만렙 달성’ 등의 밈 커뮤니케이션을 활용해 유쾌하고 친근한 브랜드 톤앤매너를 구상했습니다.</p>
+        <p><strong>STEP 5. 고객 충성도 및 서비스 확장</strong><br>적립한 Eco Point를 친환경 비누와 종량제 봉투로 교환하는 EcoCycle 순환 구조를 제안하고, LUSH 등 친환경 브랜드와의 제휴 모델을 구상했습니다.</p>
+        <h4>03. UI/UX 설계 및 Figma 프로토타이핑</h4>
+        <p><strong>프로토타입 제작</strong><br>총 28개 화면 규모의 미드·하이 피델리티 인터랙티브 프로토타입을 단독 제작했습니다.</p>
+        <p><strong>주요 구현 화면</strong></p>
+        <ul>
+          <li>온보딩 및 브랜드 웰컴 화면</li>
+          <li>수거일 D-Day 알림 및 포인트 현황 홈 대시보드</li>
+          <li>AI 재활용 마크 촬영 및 재질별 분리배출 가이드</li>
+          <li>HDPE 재질 정보 및 분리배출 방법 안내, 포인트 적립(+2P)</li>
+          <li>커뮤니티 게시판 및 포인트 교환소(EcoCycle)</li>
+        </ul>
+        <p><strong>사용자 경험 설계</strong><br>촬영부터 분리배출 정보 확인, 포인트 적립과 친환경 제품 교환으로 이어지는 사용자 흐름을 구성하고 화면 간 인터랙션을 Figma 프로토타입으로 연결했습니다.</p>
+        <div class="project-links"><a class="project-link" href="https://www.figma.com/design/mCCxqraQZJIKONZLOGjkPu/%EA%B8%B0%EB%A7%90?node-id=0-1&amp;t=1LWlqt9qupT6pwCr-1" target="_blank" rel="noopener noreferrer">Figma 프로토타입 보기 ↗</a></div>
+      </div>
+    </details>
+  </div>
+</article>
 <article class="project">
-            <div class="project-visual">
-              <span class="visual-label">ENTERTAINMENT · CAST</span><img class="project-thumb" src="dart-trip.jpg" alt="다트립 예능 콘텐츠 썸네일">
-            </div>
-            <div class="project-body">
-              <div class="project-top"><span class="project-type">ON-CAMERA EXPERIENCE</span><span class="project-number">05</span></div>
-              <h3>다트립</h3>
-              <div class="role">출연 · 미션 수행 · 현장 리액션</div>
-              <p class="project-desc">PD가 제시한 미션을 수행하고, 리액션과 애드리브로 출연자 간 호흡과 장면의 재미를 더했습니다.</p>
-              <div class="project-meta"><span class="chip">12명 참여</span><span class="chip">조회수 102회</span><span class="chip">예능 콘텐츠</span></div>
-              <details class="project-detail">
-                <summary>세부 기여 내용</summary>
-                <div class="detail-content"><strong>직접 수행</strong> 출연, 미션 수행, 출연자 간 대화와 리액션, 애드리브.<br><strong>현장 기여</strong> 촬영 흐름에 맞춰 상대방의 반응을 살피고 즉흥적으로 호흡을 맞췄습니다.</div>
-              </details>
-            </div>
-          </article>
+  <div class="project-visual">
+    <span class="visual-label">VLOG · PRODUCTION</span>
+    <img class="project-thumb" src="hangang-vlog.jpg" alt="디비전 뭐해 브이로그 썸네일" loading="lazy">
+  </div>
+  <div class="project-body">
+    <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">04</span></div>
+    <h3>디비전 뭐해 브이로그</h3>
+    <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
+    <p class="project-desc">동아리의 일상과 멤버들의 개성을 담은 브이로그를 기획하고, 촬영부터 편집까지 제작 전 과정을 단독으로 진행했습니다.</p>
+    <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">6명 참여</span><span class="chip">조회수 61회</span><span class="chip">Premiere Pro</span></div>
+    <details class="project-detail">
+      <summary>세부 기여 내용</summary>
+      <div class="detail-content">
+        <h4>상황 및 문제</h4>
+        <p>동아리의 일상과 멤버들의 캐릭터성을 외부 시청자에게 친근하게 전달할 브이로그형 콘텐츠가 필요했습니다.</p>
+        <h4>저의 역할과 실행</h4>
+        <p>저는 기획부터 현장 촬영, Adobe Premiere Pro 편집까지 전 과정을 1인으로 전담했습니다. 일상의 기록에 그치지 않고 인물별 리액션과 자막 연출을 활용해 각 멤버의 개성과 캐릭터가 드러나도록 구성했습니다.</p>
+        <h4>결과 및 평가</h4>
+        <p>유튜브 업로드 후 조회수 61회를 기록했습니다. 아이디어 기획부터 최종 영상 산출물까지 단독으로 완수하며 콘텐츠 제작 파이프라인을 체득했습니다.</p>
+        <div class="project-links"><a class="project-link" href="https://youtu.be/oIfBSdqCpT0?si=QEQPGBx5YHTKeA2o" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
+      </div>
+    </details>
+  </div>
+</article>
+<article class="project">
+  <div class="project-visual">
+    <span class="visual-label">ENTERTAINMENT · CAST</span>
+    <img class="project-thumb" src="dart-trip.jpg" alt="다트립 예능 콘텐츠 썸네일" loading="lazy">
+  </div>
+  <div class="project-body">
+    <div class="project-top"><span class="project-type">ON-CAMERA EXPERIENCE</span><span class="project-number">05</span></div>
+    <h3>다트립</h3>
+    <div class="role">출연 · 미션 수행 · 현장 리액션</div>
+    <p class="project-desc">미션 중심 버라이어티 예능에 출연해 즉흥 애드리브와 리액션으로 출연자 간 호흡과 장면의 재미를 더했습니다.</p>
+    <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">12명 참여</span><span class="chip">조회수 102회</span><span class="chip">예능 콘텐츠</span></div>
+    <details class="project-detail">
+      <summary>세부 기여 내용</summary>
+      <div class="detail-content">
+        <h4>상황 및 문제</h4>
+        <p>PD의 미션 중심 버라이어티 예능에서 출연진 간 유기적인 상호작용과 현장 재미 요소를 살려야 했습니다.</p>
+        <h4>저의 역할과 실행</h4>
+        <p>저는 출연자로 참여해 주어진 미션 수행에 그치지 않고, 상대 출연자의 반응과 장면의 흐름을 살피며 즉흥 애드리브와 리액션을 더했습니다. 이를 통해 출연자 간 대화가 자연스럽게 이어지고 현장 분위기가 살아나도록 호흡을 맞췄습니다.</p>
+        <h4>결과 및 평가</h4>
+        <p>유튜브 조회수 102회를 기록했으며, 적극적인 현장 호흡과 리액션이 영상의 재미를 살렸다는 제작진 피드백을 받았습니다.</p>
+        <div class="project-links"><a class="project-link" href="https://youtu.be/puoaImyInEQ?si=2qHK8qMu_5l01Xix" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
+      </div>
+    </details>
+  </div>
+</article>
         </div>
       </div>
     </section>
@@ -389,6 +474,7 @@
           <div class="about-copy">
             <p>문예창작학과에서 웹소설·소설·시나리오를 창작하며 인물과 이야기의 구조를 익혔고, 미디어앤아트테크놀로지학과로 전공을 확장해 아이디어를 영상과 디지털 서비스로 구현하는 과정을 경험했습니다.</p>
             <p>영화제 메인 각본을 집필하며 인물 관계와 사건의 흐름을 구성했고, 영상 콘텐츠에서는 진행 포맷 기획·외부 참여자 섭외·출연·촬영·편집까지 경험했습니다. 개인 프로젝트 에코샷에서는 Figma로 화면과 사용자 흐름을 설계했습니다. 이야기의 재미를 고민하는 힘에 실제 구현 과정을 이해하는 시각을 더해, 캐릭터의 매력을 콘텐츠로 확장하는 기획자가 되고자 합니다.</p>
+            <p>기존 캐릭터 IP 분석 및 데이터 기반 기획 역량을 강화하기 위해 최근 숏폼 채널 운영과 인사이트 분석을 병행하고 있습니다. 완성도를 높이려다 작업 시간이 길어지는 단점을 보완하기 위해 단계별 마감 일정을 나누어 관리하고, 최종 제출 전 사전 검토 시간을 별도로 확보해 실행하고 있습니다.</p>
             <div class="about-subhead">EDUCATION</div>
             <div class="education-list">
               <div class="education-item"><span class="education-date">2025.03 — 2027.02</span><div><strong>명지대학교</strong><span>미디어앤아트테크놀로지학과 · 졸업 예정</span></div></div>
@@ -416,7 +502,7 @@
             <h2>함께 재미있는 이야기를<br>만들고 싶습니다.</h2>
             <p>새로운 캐릭터와 콘텐츠를 고민하는 일에 열려 있습니다.</p>
           </div>
-          <a class="email" href="mailto:as0377599@naver.com">✉ as0377599@naver.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-actions"><a class="email" href="mailto:as0377599@naver.com">✉ as0377599@naver.com <span aria-hidden="true">↗</span></a><button class="copy-email" type="button" data-copy-email="as0377599@naver.com">이메일 주소 복사하기</button><span class="copy-feedback" aria-live="polite"></span></div>
         </div>
       </div>
     </section>
@@ -426,5 +512,30 @@
     <span>© 2026 윤지희 · 콘텐츠 기획 포트폴리오</span>
     <span>STORY · CHARACTER · CONTENT</span>
   </footer>
+
+  <script>
+    document.querySelectorAll('[data-copy-email]').forEach(function (button) {
+      button.addEventListener('click', async function () {
+        const email = button.getAttribute('data-copy-email');
+        const feedback = button.parentElement.querySelector('.copy-feedback');
+        try {
+          await navigator.clipboard.writeText(email);
+          feedback.textContent = '이메일 주소를 복사했습니다.';
+        } catch (error) {
+          const field = document.createElement('textarea');
+          field.value = email;
+          field.setAttribute('readonly', '');
+          field.style.position = 'absolute';
+          field.style.left = '-9999px';
+          document.body.appendChild(field);
+          field.select();
+          const copied = document.execCommand('copy');
+          field.remove();
+          feedback.textContent = copied ? '이메일 주소를 복사했습니다.' : '복사에 실패했습니다. 이메일 주소를 직접 선택해 주세요.';
+        }
+      });
+    });
+  </script>
+
 </body>
 </html>
