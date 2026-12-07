@@ -190,6 +190,100 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
  .author-keywords span{font-size:8px;padding:3px 5px}
 }
 
+
+/* Printed-book treatment: paper grain, page gutter, folios and manuscript cards */
+body{
+  background-color:#FAF7F2;
+  background-image:
+    radial-gradient(ellipse at 14% 18%,rgba(120,98,70,.035) 0 1px,transparent 1.8px),
+    radial-gradient(ellipse at 76% 63%,rgba(120,98,70,.028) 0 1px,transparent 1.7px),
+    radial-gradient(ellipse at 42% 88%,rgba(255,255,255,.42) 0 1px,transparent 2px);
+  background-size:19px 23px,27px 31px,17px 19px;
+}
+main>.hero,main>section{
+  position:relative;
+  isolation:isolate;
+  background:linear-gradient(90deg,rgba(88,68,47,.035),rgba(255,255,255,.12) 34px,transparent 100%);
+  box-shadow:inset 1px 0 0 rgba(120,98,70,.08);
+}
+main>.hero::before,main>section::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:0;top:0;bottom:0;width:38px;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(75,58,42,.09),rgba(75,58,42,.025) 12px,transparent 38px);
+}
+main>.hero>*{position:relative;z-index:1}
+main>section>.wrap{position:relative;z-index:1}
+.hero{padding-top:92px;padding-bottom:45px}
+section{padding-bottom:30px}
+#works .section-head,#about .section-head{margin-bottom:35px}
+#works .section-head h2,#about .section-head h2{
+  font-size:clamp(2.1rem,3.2vw,2.75rem);
+  line-height:1.35;
+  letter-spacing:-.045em;
+  margin:8px 0 0;
+}
+#works .section-head{justify-content:flex-start}
+.featured-project h3{font-size:clamp(1.65rem,2.1vw,1.85rem)}
+.project{
+  border-radius:3px;
+  border-color:#E5DFD5;
+  box-shadow:2px 2px 0 #E9E1D6,5px 6px 0 #EDE6DC,0 9px 22px rgba(42,35,27,.045);
+}
+.project:hover{box-shadow:3px 3px 0 #E9E1D6,6px 7px 0 #EDE6DC,0 11px 25px rgba(42,35,27,.06)}
+.project-visual{border-radius:0;background:#F3EFE6}
+.project-tags{
+  display:flex;flex-wrap:wrap;gap:5px 12px;
+  margin:0;padding:10px 18px 11px;
+  border-bottom:1px solid #E5DFD5;
+  background:#FCFAF7;
+  color:#3E434D;
+  font-size:10px;line-height:1.65;
+}
+.project-tags span{white-space:normal}
+.featured-project .project-body{padding:clamp(25px,3.5vw,40px)}
+.project-grid .project-body{padding:23px 25px 25px}
+.project-top{margin-bottom:2px}
+.project-body h3{margin-top:9px}
+.project-body .role{margin-bottom:17px}
+.project-body .project-desc{margin-top:0}
+.about-page{position:relative}
+.book-folio{
+  width:min(1160px,calc(100% - 64px));
+  margin:38px auto 0;
+  display:flex;align-items:center;justify-content:center;
+  color:#3E434D;
+  font:12px/1.5 "MaruBuri","Noto Serif KR",serif;
+  letter-spacing:.12em;
+}
+.book-folio::before,.book-folio::after{
+  content:"";height:1px;flex:1;max-width:150px;
+  background:linear-gradient(90deg,transparent,#D8D0C5);
+}
+.book-folio::after{background:linear-gradient(90deg,#D8D0C5,transparent)}
+.book-folio span{padding:0 18px}
+.hero-folio{margin-top:0;margin-bottom:4px}
+#contact{padding-top:82px;padding-bottom:28px}
+#contact .book-folio{margin-top:36px}
+@media(max-width:768px){
+  .hero{padding-top:42px;padding-bottom:30px}
+  section{padding-bottom:24px}
+  #works .section-head,#about .section-head{margin-bottom:28px}
+  #works .section-head h2,#about .section-head h2{font-size:clamp(2rem,6.4vw,2.45rem)}
+  .featured-project h3{font-size:1.65rem}
+  .project-tags{padding:9px 15px 10px;font-size:9px;gap:4px 9px}
+  .featured-project .project-body,.project-grid .project-body{padding:22px 20px 23px}
+  .book-folio{width:calc(100% - 36px);margin-top:28px}
+  .hero-folio{margin-top:0}
+  #contact{padding-top:60px;padding-bottom:22px}
+}
+@media(max-width:380px){
+  .book-folio{width:calc(100% - 28px)}
+  .project-tags{font-size:8.5px}
+}
+
 </style>
 </head>
 <body>
@@ -232,6 +326,7 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
 <div class="hero-main"><div class="hero-identity"><div><div class="hero-name"><h1>윤지희</h1></div><p class="hero-target">캐릭터 IP 콘텐츠 기획작가 <span>| Character IP Content Planner</span></p></div></div><div class="hero-intro">
 <p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장해,<br>사람들이 캐릭터를 좋아할 이유를 만드는 <span class="highlight-phrase">콘텐츠를 기획</span>합니다.</p>
 <p class="hero-sub">CHARACTER IP · STORYTELLING · CONTENT PLANNING</p></div></div></div>
+    <div class="book-folio hero-folio" aria-label="페이지 1"><span>- 1 -</span></div>
 
     <section id="works">
       <div class="wrap">
@@ -240,7 +335,6 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
             <div class="section-kicker">CHAPTER 01 — SELECTED WORKS</div>
             <h2>기획하고, 만들고, 전달한 것들.</h2>
           </div>
-          <p class="section-note">스토리와 캐릭터 설계부터 포맷 기획, 세계관 브랜딩, 영상 연출까지 기획의 흐름이 읽히도록 대표작 5점을 구성했습니다.</p>
         </div>
 
         <div class="featured-label">FEATURED WORK</div><div class="featured-work"><article class="project featured-project">
@@ -248,10 +342,11 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
     <span class="visual-label">STORY · SCRIPT</span>
     <img class="project-thumb" src="division-film.png" alt="디비전 영화제 출품작 썸네일" loading="lazy">
   </div>
+  <div class="project-tags"><span>#영혼체인지_캠퍼스로코</span><span>#짝사랑환상붕괴_S19</span><span>#반전캐릭터케미</span></div>
   <div class="project-body">
     <div class="project-top"><span class="project-type">STORY DEVELOPMENT</span><span class="project-number">p. 01</span></div>
     <h3>디비전 영화제</h3>
-    <div class="role">스토리 구성 · 메인 각본 집필</div><div class="project-tags"><span>#영혼체인지_캠퍼스로코</span><span>#짝사랑환상붕괴_S19</span><span>#반전캐릭터케미</span></div>
+    <div class="role">스토리 구성 · 메인 각본 집필</div>
     <p class="project-desc">남녀 주인공의 영혼이 바뀌는 로맨스 코미디의 인물 관계와 플롯을 설계하고, 캐릭터의 성격이 살아나도록 대사와 장면을 구성했습니다.</p><blockquote class="featured-quote">“잠만, 이게 뭔 냄새야. 이상하네. 김동준은 운동하고 와도 한 번도 이런 냄새 안 났던 거 같은데.”<cite>— S#19 동아리방, 예원(Na)</cite></blockquote>
     <div class="project-meta"><span class="chip">2025.09 – 2025.12</span><span class="chip">10명 참여</span></div>
     <template class="project-detail-template">
@@ -275,10 +370,11 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
     <span class="visual-label">FORMAT · CASTING</span>
     <img class="project-thumb" src="avatar-intro.jpg" alt="아바타 소개팅 썸네일" loading="lazy">
   </div>
+  <div class="project-tags"><span>#지령자_상황극포맷</span><span>#관계성빌드업</span><span>#돌발리액션유도</span></div>
   <div class="project-body">
     <div class="project-top"><span class="project-type">CONTENT PLANNING</span><span class="project-number">p. 02</span></div>
     <h3>아바타 소개팅</h3>
-    <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div><div class="project-tags"><span>#지령자_상황극포맷</span><span>#관계성빌드업</span><span>#돌발리액션유도</span></div>
+    <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
     <p class="project-desc">참여자를 섭외하고, ‘지령자’ 포맷과 질문을 설계해 낯선 출연자 사이의 관계성과 즉흥적인 재미를 끌어냈습니다.</p>
     <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">8명 참여</span></div>
     <template class="project-detail-template">
@@ -300,10 +396,11 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
     <span class="visual-label">BRAND STRATEGY · UI/UX</span>
     <img class="project-thumb" src="./ecoshot-main.png" alt="EcoShot 모바일 앱 Figma 프로토타입 4개 화면" loading="lazy">
   </div>
+  <div class="project-tags"><span>#24세자취생_김에코</span><span>#바쁜직장인_민수</span><span>#습관형성에코세계관</span></div>
   <div class="project-body">
     <div class="project-top"><span class="project-type">BRAND STRATEGY &amp; UI/UX DESIGN</span><span class="project-number">p. 03</span></div>
     <h3>EcoShot (에코샷)</h3>
-    <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div><div class="project-tags"><span>#24세자취생_김에코</span><span>#바쁜직장인_민수</span><span>#습관형성에코세계관</span></div>
+    <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div>
     <p class="project-desc">재활용 마크 촬영을 통한 분리배출 안내부터 포인트 적립과 친환경 교환 시스템까지, 환경 실천을 쉽고 재미있는 습관으로 연결하는 모바일 플랫폼을 기획·디자인했습니다.</p>
     <div class="project-meta"><span class="chip">2025.09 – 2026.10</span><span class="chip">1인 프로젝트</span><span class="chip">Figma</span></div>
     <template class="project-detail-template">
@@ -343,10 +440,11 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
     <span class="visual-label">VLOG · PRODUCTION</span>
     <img class="project-thumb" src="hangang-vlog.jpg" alt="디비전 뭐해 브이로그 썸네일" loading="lazy">
   </div>
+  <div class="project-tags"><span>#동아리일상캐릭터화</span><span>#리액션자막연출</span></div>
   <div class="project-body">
     <div class="project-top"><span class="project-type">CONTENT PRODUCTION</span><span class="project-number">p. 04</span></div>
     <h3>디비전 뭐해 브이로그</h3>
-    <div class="role">콘텐츠 기획 · 촬영 · 편집</div><div class="project-tags"><span>#동아리일상캐릭터화</span><span>#리액션자막연출</span></div>
+    <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
     <p class="project-desc">팀원들과 함께 동아리의 일상을 담은 브이로그를 기획·촬영하고, 메인 편집을 담당해 유튜브 업로드까지 진행했습니다.</p>
     <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">6명 참여</span><span class="chip">Premiere Pro</span></div>
     <template class="project-detail-template">
@@ -368,10 +466,11 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
     <span class="visual-label">ENTERTAINMENT · CAST</span>
     <img class="project-thumb" src="dart-trip.jpg" alt="다트립 예능 콘텐츠 썸네일" loading="lazy">
   </div>
+  <div class="project-tags"><span>#현장애드리브플레이</span><span>#출연자호흡시너지</span></div>
   <div class="project-body">
     <div class="project-top"><span class="project-type">ON-CAMERA EXPERIENCE</span><span class="project-number">p. 05</span></div>
     <h3>다트립</h3>
-    <div class="role">출연 · 미션 수행 · 현장 리액션</div><div class="project-tags"><span>#현장애드리브플레이</span><span>#출연자호흡시너지</span></div>
+    <div class="role">출연 · 미션 수행 · 현장 리액션</div>
     <p class="project-desc">미션 중심 버라이어티 예능에 출연해 즉흥 애드리브와 리액션으로 출연자 간 호흡과 장면의 재미를 더했습니다.</p>
     <div class="project-meta"><span class="chip">2026.03 – 2026.06</span><span class="chip">12명 참여</span><span class="chip">예능 콘텐츠</span></div>
     <template class="project-detail-template">
@@ -390,6 +489,7 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
 </article></div>
         </div>
       </div>
+      <div class="book-folio" aria-label="페이지 2"><span>- 2 -</span></div>
     </section>
 
     <section id="about">
@@ -409,7 +509,7 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
               <p>영화제 메인 각본을 집필하며 인물 관계와 사건의 흐름을 구성했고, 영상 콘텐츠에서는 진행 포맷 기획·참여자 섭외·출연·촬영·편집까지 경험했습니다. 개인 프로젝트 에코샷에서는 Figma로 화면과 사용자 흐름을 설계했습니다. <span class="essay-highlight">이야기의 재미를 고민하는 힘에 실제 구현 과정을 이해하는 시각을 더해, 캐릭터의 매력을 콘텐츠로 확장하는 기획자가 되고자 합니다.</span></p>
             </div>
             <div class="essay-section">
-              <h3>03. 데이터 감각과 단단한 마감 루틴</h3>
+              <h3>03. 데이터 분석과 체계적인 일정 관리</h3>
               <p>기존 캐릭터 IP 분석 및 데이터 기반 기획 역량을 강화하기 위해 최근 숏폼 채널 운영과 인사이트 분석을 병행하고 있습니다. 완성도를 높이려다 작업 시간이 길어지는 단점을 보완하기 위해 단계별 마감 일정을 나누어 관리하고, 최종 제출 전 사전 검토 시간을 별도로 확보해 실행하고 있습니다.</p>
             </div>
             <div class="biography-index">
@@ -431,6 +531,7 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
           </div>
         </div>
       </div>
+      <div class="book-folio" aria-label="페이지 3"><span>- 3 -</span></div>
     </section>
 
     <section id="contact">
@@ -444,6 +545,7 @@ button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!import
           <div class="contact-actions"><a class="email" href="mailto:as0377599@naver.com">✉ as0377599@naver.com <span aria-hidden="true">↗</span></a><button class="copy-email" type="button" data-copy-email="as0377599@naver.com">이메일 주소 복사하기</button><span class="copy-feedback" aria-live="polite"></span></div>
         </div>
       </div>
+      <div class="book-folio" aria-label="페이지 4"><span>- 4 -</span></div>
     </section>
   </main>
 
