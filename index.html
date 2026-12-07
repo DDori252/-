@@ -7,7 +7,7 @@
   <title>윤지희 | Content Planner Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=MaruBuri:wght@500;700&family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=MaruBuri:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
 :root{--paper:#FAF7F2;--card:#FFFFFF;--ink:#181A1F;--slate:#3E434D;--line:#E5DFD5;--teal:#1B5E63;--teal-soft:#EAF2F0;--coral:#D95D39;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--editorial:"MaruBuri","Noto Serif KR",serif;--sans:"Pretendard","Malgun Gothic",sans-serif;--shadow:0 8px 26px rgba(42,35,27,.055)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7;word-break:keep-all;overflow-x:hidden}body.drawer-open{overflow:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 64px));margin:0 auto}.reading-progress{position:fixed;z-index:200;top:0;left:0;width:100%;height:3px;background:transparent;pointer-events:none}.reading-progress span{display:block;width:0;height:100%;background:var(--coral);transform-origin:left center}
@@ -147,6 +147,49 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
  .essay-section h3{font-size:17px}
 }
 
+
+/* Unified MaruBuri editorial typography and responsive refinements */
+:root{--serif:"MaruBuri","Noto Serif KR",serif;--editorial:"MaruBuri","Noto Serif KR",serif;--sans:"MaruBuri","Noto Serif KR",serif}
+*,*::before,*::after{font-family:"MaruBuri","Noto Serif KR",serif!important;letter-spacing:-.01em}
+body{font-family:"MaruBuri","Noto Serif KR",serif!important;line-height:1.78;letter-spacing:-.01em}
+button,input,textarea,select{font-family:"MaruBuri","Noto Serif KR",serif!important}
+.project-desc,.section-note,.about-copy,.essay-copy,.drawer-content .detail-content,.contact p,footer,.nav-links,.project-tags,.chip,.role,.detail-open,.project-link,.copy-email,.drawer-pagination button,.drawer-page-count{line-height:1.78}
+.hero{grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.author-profile-row{width:100%;justify-content:center;margin:0 auto;gap:18px}
+.author-profile-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.author-keywords{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:4px;white-space:nowrap}
+.author-keywords span{padding:4px 6px;font-size:9px;letter-spacing:-.045em;white-space:nowrap}
+.author-phrase{font-size:clamp(1.35rem,1.55vw,1.5rem);line-height:1.45;white-space:nowrap;letter-spacing:-.045em}
+#works{padding-top:48px}
+#works .section-head h2{font-size:clamp(2.1rem,3.2vw,2.75rem);letter-spacing:-.045em}
+.project-grid .project-desc,.project-desc{display:block;-webkit-line-clamp:unset;-webkit-box-orient:initial;overflow:visible;min-height:0;height:auto;max-height:none;white-space:normal}
+.project-grid .project-body{height:auto}
+@media(max-width:900px) and (min-width:769px){
+ .author-dossier{padding:32px 24px}
+ .author-profile-row{gap:12px}
+ .author-photo{width:116px;height:116px;flex-basis:116px}
+ .author-keywords{flex-wrap:wrap;white-space:normal}
+ .author-keywords span{font-size:8px;padding:3px 5px}
+ .author-phrase{font-size:1.2rem}
+}
+@media(max-width:768px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:30px}
+ .author-profile-row{width:100%;justify-content:center;gap:16px;flex-wrap:wrap}
+ .author-profile-copy{align-items:center;max-width:100%}
+ .author-keywords{flex-wrap:wrap;justify-content:center;white-space:normal}
+ .author-keywords span{font-size:9px;padding:4px 7px}
+ .author-phrase{font-size:clamp(1.15rem,4.6vw,1.35rem);white-space:nowrap;text-align:center}
+ #works{padding-top:42px}
+ #works .section-head h2{font-size:clamp(2rem,6.4vw,2.45rem);white-space:normal}
+ .project-desc,.project-grid .project-desc{display:block;min-height:0;height:auto;max-height:none;overflow:visible}
+}
+@media(max-width:380px){
+ .author-profile-row{gap:12px}
+ .author-photo{width:96px;height:96px;flex-basis:96px}
+ .author-phrase{font-size:1.05rem}
+ .author-keywords span{font-size:8px;padding:3px 5px}
+}
+
 </style>
 </head>
 <body>
@@ -176,7 +219,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
       <img class="author-photo" src="./profile.jpg" alt="작가 윤지희 프로필 사진">
       <div class="author-profile-copy">
         <div class="author-keywords"><span>#문예창작_서사설계</span><span>#로코_코미디감각</span><span>#아이디어의_영상구현</span></div>
-        <p class="author-phrase">Stories become<br>living characters.</p>
+        <p class="author-phrase">Stories become living characters.</p>
       </div>
     </div>
     <div class="author-card-bottom">
