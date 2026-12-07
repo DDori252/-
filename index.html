@@ -377,14 +377,16 @@ header{background:rgba(250,247,242,.96)}
 .hero-feature-link:hover{gap:16px}
 @media(max-width:768px){.hero-feature-link{margin-top:18px;font-size:12px}}
 
-/* Chapter 02: all essay sections on the left, biography table on the right */
-#about .essay-copy{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-rows:auto auto auto auto;column-gap:42px;row-gap:22px;align-items:start}
+/* Chapter 02: respect the book gutter; essay stays fully within the left page */
+#about .essay-copy{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto;column-gap:76px;row-gap:18px;align-items:start}
 #about .essay-running-head{grid-column:1/-1;grid-row:1}
 #about .essay-section:nth-of-type(2){grid-column:1;grid-row:2}
 #about .essay-section:nth-of-type(3){grid-column:1;grid-row:3}
 #about .essay-section:nth-of-type(4){grid-column:1;grid-row:4}
-#about .essay-section{margin-bottom:4px}
-#about .biography-index{grid-column:2;grid-row:2 / span 3;align-self:start;margin-top:0;padding:0 0 0 26px;border-left:1px solid #E5DDD1}
+#about .essay-section{min-width:0;margin-bottom:2px}
+#about .essay-section h3{font-size:18px;line-height:1.45}
+#about .essay-section p{font-size:14px;line-height:1.9;overflow-wrap:break-word}
+#about .biography-index{grid-column:2;grid-row:2 / span 3;align-self:start;min-width:0;margin-top:0;padding:0 0 0 26px;border-left:1px solid #E5DDD1}
 .hero-copy{max-width:560px;width:100%;font-size:clamp(24px,2.25vw,29px);line-height:1.78;letter-spacing:-.06em;text-wrap:pretty}
 .hero-copy .highlight-phrase{white-space:nowrap}
 #works .project-visual,
@@ -399,7 +401,7 @@ header{background:rgba(250,247,242,.96)}
   object-fit:contain;object-position:center center;border-radius:8px;
 }
 @media(max-width:900px){
- #about .essay-copy{column-gap:34px;row-gap:25px}
+ #about .essay-copy{column-gap:38px;row-gap:20px}
  #about .biography-index{padding-left:20px}
  .hero-copy{font-size:clamp(23px,2.6vw,27px)}
 }
