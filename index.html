@@ -127,6 +127,35 @@
     .project-detail[open] summary::after { content: "−"; }
     .detail-content { padding-top: 13px; color: var(--muted); font-size: 12px; line-height: 1.8; }
     .detail-content strong { color: var(--ink); font-weight: 700; }
+
+    /* EcoShot 상세 프로젝트 */
+    .eco-detail h4 {
+      margin: 22px 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      color: var(--sage-dark);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: -.025em;
+    }
+    .eco-detail h4:first-child { margin-top: 0; }
+    .eco-detail p { margin: 0 0 15px; }
+    .eco-detail ul { margin: -5px 0 17px; padding-left: 18px; }
+    .eco-detail li { margin-bottom: 5px; }
+    .eco-figma-link {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 9px 13px;
+      border: 1px solid var(--sage);
+      border-radius: 6px;
+      color: var(--sage-dark);
+      font-size: 11px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background .2s ease;
+    }
+    .eco-figma-link:hover { background: var(--sage-pale); }
+
     .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: start; }
     .about-intro { font-size: 25px; line-height: 1.55; letter-spacing: -.045em; font-weight: 600; }
     .about-intro span { color: var(--sage-dark); }
@@ -257,19 +286,56 @@
               </details>
             </div>
           </article>
-<article class="project">
-<div class="project-visual"><span class="visual-label">SERVICE · UI/UX</span><img class="project-thumb" src="ecoshot-ui.jpg" alt="에코샷 AI 화장품 공병 분리배출 서비스 Figma 모바일 화면" loading="lazy"></div>
-<div class="project-body">
-<div class="project-top"><span class="project-type">SERVICE PLANNING · UI/UX DESIGN</span><span class="project-number">03</span></div>
-<h3>에코샷(EcoShot)</h3><div class="role">서비스 기획 · UI/UX 디자인 · 프로토타입</div>
-<p class="project-desc">화장품 용기의 재질과 분리배출 방법을 안내하고, 공병 회수 참여까지 연결하는 친환경 실천 서비스를 기획했습니다.</p>
-<div class="project-meta"><span class="chip">개인 프로젝트</span><span class="chip">Figma</span><span class="chip">프로토타입 구현</span></div>
-<details class="project-detail"><summary>세부 기여 내용</summary><div class="detail-content">
-<strong>기획 배경</strong> 화장품 용기는 본체와 펌프 등 부속품의 재질이 달라 분리배출 방법을 한눈에 파악하기 어렵다는 점에 주목했습니다.<br>
-<strong>서비스 설계</strong> 재활용 마크 촬영을 우선 안내하고, 마크가 없거나 복합재질인 경우에는 AI 사진 인식으로 분리배출 정보를 제공하는 흐름을 구상했습니다.<br>
-<strong>화면·사용자 흐름</strong> Figma로 촬영, 재질 확인, 부속품별 분리배출 안내, 인근 공병 회수처 확인과 방문 인증 화면을 구성하고 주요 사용자 흐름을 프로토타입으로 구현했습니다.<br>
-<strong>기획 의도</strong> 단순 정보 제공에서 끝나지 않고 회수처 탐색과 참여 보상까지 이어지도록 기능을 연결했습니다.
-</div></details></div></article>
+
+          <article class="project">
+            <div class="project-visual">
+              <span class="visual-label">BRAND STRATEGY · UI/UX</span>
+              <img class="project-thumb" src="ecoshot-main.png" alt="EcoShot 모바일 앱 Figma 프로토타입 4개 화면" loading="lazy">
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-type">BRAND STRATEGY &amp; UI/UX DESIGN</span>
+                <span class="project-number">03</span>
+              </div>
+              <h3>EcoShot (에코샷)</h3>
+              <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div>
+              <p class="project-desc">재활용 마크 촬영으로 분리배출 방법을 안내하고, 수거일 알림과 리워드 시스템을 결합해 환경 실천을 쉽고 재미있는 습관으로 만드는 모바일 플랫폼을 기획·디자인했습니다.</p>
+              <div class="project-meta">
+                <span class="chip">1인 프로젝트</span>
+                <span class="chip">기여도 100%</span>
+                <span class="chip">Figma 프로토타입</span>
+              </div>
+              <details class="project-detail">
+                <summary>세부 기여 내용</summary>
+                <div class="detail-content eco-detail">
+                  <h4>01. 기획 배경 및 문제 정의</h4>
+                  <p><strong>타겟 및 페르소나</strong><br>분리배출 기준이 헷갈리고 수거일을 자주 놓치는 20~30대 1인 가구를 핵심 타겟으로 설정했습니다. 자취 대학생 김에코(24세)와 직장인 민수(31세)를 페르소나로 구체화했습니다.</p>
+                  <p><strong>핵심 해결 전략</strong><br>사용자의 귀찮음과 무관심을 해결 과제로 정의하고, 촬영 → 실천 → 보상 → 공유 → 습관으로 이어지는 직관적인 서비스 경험 흐름을 설계했습니다.</p>
+
+                  <h4>02. 5단계 브랜드 런칭 전략</h4>
+                  <p><strong>STEP 1. 시장 진입 및 포지셔닝</strong><br>기존 검색형 분리배출 앱과 차별화하기 위해 사용 편의성과 환경 실천의 지속성을 핵심 가치로 설정했습니다.</p>
+                  <p><strong>STEP 2. 브랜드 아이덴티티 구축</strong><br>“한 번의 샷으로, 환경이 달라진다”라는 슬로건을 설정하고 셔터 심볼 로고, Eco Green 컬러 시스템, Pretendard 서체를 적용했습니다.</p>
+                  <p><strong>STEP 3. 브랜드 인지도 확보</strong><br>릴스·쇼츠 기반 참여형 퀴즈 캠페인 ‘이거 재활용일까?’와 앱 설치 전환 퍼널을 기획했습니다. 첫 달 다운로드 10,000건, 전환율 15% 이상을 런칭 목표 KPI로 설정했습니다.</p>
+                  <p><strong>STEP 4. 브랜드 연상 및 커뮤니케이션</strong><br>‘분리배출? 야호’, ‘환경력 만렙 달성’ 등의 밈 커뮤니케이션을 활용해 유쾌하고 친근한 브랜드 톤앤매너를 구상했습니다.</p>
+                  <p><strong>STEP 5. 고객 충성도 및 서비스 확장</strong><br>적립한 Eco Point를 친환경 비누와 종량제 봉투로 교환하는 EcoCycle 순환 구조를 제안하고, LUSH 등 친환경 브랜드와의 제휴 모델을 구상했습니다.</p>
+
+                  <h4>03. UI/UX 설계 및 Figma 프로토타이핑</h4>
+                  <p><strong>프로토타입 제작</strong><br>총 28개 화면 규모의 미드·하이 피델리티 인터랙티브 프로토타입을 단독 제작했습니다.</p>
+                  <p><strong>주요 구현 화면</strong></p>
+                  <ul>
+                    <li>온보딩 및 브랜드 웰컴 화면</li>
+                    <li>수거일 D-Day 알림 및 포인트 현황 홈 대시보드</li>
+                    <li>AI 재활용 마크 촬영 및 재질별 분리배출 가이드</li>
+                    <li>HDPE 재질 정보 및 분리배출 방법 안내, 포인트 적립(+2P)</li>
+                    <li>커뮤니티 게시판 및 포인트 교환소(EcoCycle)</li>
+                  </ul>
+                  <p><strong>사용자 경험 설계</strong><br>촬영부터 분리배출 정보 확인, 포인트 적립과 친환경 제품 교환으로 이어지는 사용자 흐름을 구성하고 화면 간 인터랙션을 Figma 프로토타입으로 연결했습니다.</p>
+
+                  <a class="eco-figma-link" href="https://www.figma.com/design/mCCxqraQZJIKONZLOGjkPu/%EA%B8%B0%EB%A7%90?node-id=0-1&amp;t=1LWlqt9qupT6pwCr-1" target="_blank" rel="noopener noreferrer">Figma 프로토타입 보기 ↗</a>
+                </div>
+              </details>
+            </div>
+          </article>
 <article class="project">
             <div class="project-visual">
               <span class="visual-label">VLOG · PRODUCTION</span><img class="project-thumb" src="hangang-vlog.jpg" alt="한강 브이로그 썸네일">
