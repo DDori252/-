@@ -284,6 +284,82 @@ section{padding-bottom:30px}
   .project-tags{font-size:8.5px}
 }
 
+
+/* Open-book editorial system: keep the overview scannable, open each project as a spread */
+header{background:rgba(250,247,242,.96)}
+.hero{position:relative;width:min(1160px,calc(100% - 64px));margin:54px auto 34px;padding:54px 48px 48px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:center;border:1px solid #DED5C9;background:linear-gradient(90deg,#FFFDF8 0%,#FFFDF8 48.9%,#E5DCCF 49.7%,#CFC3B3 50%,#E5DCCF 50.3%,#FFFDF8 51.1%,#FFFDF8 100%);box-shadow:0 3px 0 #E8E0D5,0 14px 34px rgba(42,35,27,.07)}
+.hero::before{left:0;right:0;top:0;bottom:auto;width:auto;height:9px;background:linear-gradient(180deg,rgba(89,70,49,.10),transparent)}
+.hero::after{content:"";position:absolute;left:50%;top:24px;bottom:24px;width:1px;background:rgba(123,104,82,.17);pointer-events:none}
+.hero-art{padding:0 38px 0 4px}.hero-art:before{display:none}
+.hero-dossier,.author-dossier{min-height:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.author-card-top{padding-bottom:18px}.author-profile-row{padding:30px 0}.author-photo{width:116px;height:116px;flex-basis:116px}.author-card-bottom{padding-top:18px}
+.hero-main{padding:8px 8px 8px 48px}.hero-identity{margin-bottom:32px}.hero-name h1{font-size:clamp(2.5rem,4vw,3.5rem)}.hero-copy{font-size:clamp(25px,2.7vw,34px);line-height:1.85}.hero-sub{letter-spacing:.13em}
+.hero-folio{margin-top:0;margin-bottom:8px}
+#works,#about,#contact{border-top:1px solid #DCD3C7}#works{padding-top:76px}
+#works .section-head{margin-bottom:34px}#works .featured-work{margin-bottom:42px}
+#works .project{border-radius:2px;background:#FFFEFB;border-color:#E4DCCF;box-shadow:2px 2px 0 #E8E0D5,5px 6px 0 #F0EAE1,0 8px 20px rgba(42,35,27,.045)}
+#works .project:hover{transform:translateY(-2px);box-shadow:3px 3px 0 #E8E0D5,6px 7px 0 #F0EAE1,0 12px 24px rgba(42,35,27,.07)}
+#works .featured-project{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)}
+#works .featured-project .project-visual{height:100%;min-height:280px;aspect-ratio:auto}
+#works .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#works .project-grid .project-visual{aspect-ratio:16/9}
+#works .project-visual{background:#F1EDE5}#works .project-body{background:#FFFEFB}#works .project-tags{background:#F9F6F0}
+#works .project-grid .project-desc{display:block;min-height:0}
+#works .detail-open{font-family:var(--editorial);font-weight:700}
+.project-drawer{width:min(1080px,calc(100vw - 56px));max-height:min(88dvh,940px);border:1px solid #D9D0C4;border-radius:3px;background:#FFFDF8;box-shadow:0 18px 60px rgba(24,26,31,.22),5px 5px 0 rgba(220,211,199,.65)}
+.drawer-header{padding:15px 28px;background:#F8F4EC;border-bottom:1px solid #E4DCCF}
+.drawer-close{border-radius:50%;background:#FFFDF8}
+.drawer-content{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);padding:0;overflow:hidden;gap:0}
+.drawer-spread-left{min-width:0;padding:34px 30px 38px;background:linear-gradient(90deg,#F7F2E9 0%,#FBF8F1 96%,#E8DFD2 100%);border-right:1px solid #D9D0C4;overflow-y:auto}
+.drawer-spread-right{min-width:0;padding:34px clamp(26px,4vw,48px) 42px;overflow-y:auto;max-height:calc(min(88dvh,940px) - 122px);background:linear-gradient(90deg,rgba(119,96,68,.035),transparent 26px),#FFFDF8}
+.drawer-spread-left .drawer-project-visual{aspect-ratio:4/3;height:auto;min-height:0;margin-bottom:20px;border:1px solid #E1D8CC;background:#EEE9E0}
+.drawer-spread-left .drawer-project-visual img{object-fit:contain}
+.drawer-spread-left .role{margin:0 0 14px}
+.drawer-spread-left .project-tags{margin:0;padding:13px 0;border-top:1px solid #DCD3C7;border-bottom:1px solid #DCD3C7;background:transparent;font-family:var(--editorial);font-size:11px;line-height:1.9}
+.drawer-spread-left .project-meta{margin-top:15px}
+.drawer-spread-right .drawer-kicker{font-family:var(--editorial);letter-spacing:.12em}
+.drawer-spread-right h3{margin:10px 0 20px;padding-bottom:18px;border-bottom:1px solid #DCD3C7;font-size:clamp(27px,3vw,36px)}
+.drawer-summary{margin:0 0 26px;padding:0 0 20px;color:var(--ink);font:600 16px/1.9 var(--editorial);border-bottom:1px solid #E7DFD4}
+.drawer-content .detail-content{font-size:14px;line-height:1.95}
+.drawer-content .detail-content h4{margin:25px 0 11px;padding:0 0 8px;border-bottom:1px solid #E5DDD1;font-family:var(--editorial);font-size:16px}
+.drawer-content .detail-content p{margin-bottom:14px}.drawer-content .detail-content li{margin-bottom:7px}
+.drawer-pagination{background:#F8F4EC;border-top:1px solid #E4DCCF}.drawer-pagination button{border-radius:2px;font-family:var(--editorial)}
+.about-page{padding:42px 48px;border:1px solid #DED5C9;border-radius:2px;background:linear-gradient(90deg,#FFFDF8 0%,#FFFDF8 49.5%,#E8DFD2 50%,#FFFDF8 50.5%,#FFFDF8 100%);box-shadow:2px 3px 0 #E8E0D5,7px 9px 24px rgba(42,35,27,.045)}
+.essay-copy{display:grid;grid-template-columns:1fr 1fr;column-gap:62px;align-items:start}
+.essay-running-head{grid-column:1/-1}
+.essay-section:nth-of-type(2){grid-column:1}.essay-section:nth-of-type(3){grid-column:2}.essay-section:nth-of-type(4){grid-column:1}
+.biography-index{grid-column:2;grid-row:3 / span 3;padding-left:28px;border-left:1px solid #E5DDD1}
+.about-profile,.skill-group{border-radius:2px;box-shadow:none}
+#contact .contact{border-radius:2px;border:1px solid #D5DED8;background:linear-gradient(90deg,#F1F5F1,#E8F0EC);box-shadow:2px 3px 0 #DCE6E0,7px 9px 22px rgba(42,35,27,.04)}
+.book-folio{font-family:var(--editorial);letter-spacing:.18em}
+@media(max-width:900px){
+ .hero{padding:40px 32px;gap:0}.hero-art{padding-right:25px}.hero-main{padding-left:32px}
+ .author-photo{width:96px;height:96px;flex-basis:96px}.author-keywords span{white-space:normal}
+ .essay-copy{column-gap:34px}.about-page{padding:34px 30px}
+}
+@media(max-width:768px){
+ .hero{width:min(100% - 36px,600px);margin:24px auto 28px;padding:28px 22px 30px;grid-template-columns:1fr;gap:25px;background:linear-gradient(180deg,#FFFDF8 0%,#FFFDF8 49.5%,#E8DFD2 50%,#FFFDF8 50.5%,#FFFDF8 100%)}
+ .hero::after{left:22px;right:22px;top:50%;bottom:auto;width:auto;height:1px}
+ .hero-art{padding:0 4px 24px}.hero-main{padding:24px 4px 0}
+ .hero-identity{margin-bottom:20px}.hero-name h1{font-size:2.2rem}.hero-copy{font-size:clamp(23px,6vw,30px)}
+ .author-profile-row{justify-content:flex-start;flex-wrap:nowrap}.author-profile-copy{align-items:flex-start}.author-keywords{justify-content:flex-start}.author-phrase{text-align:left;white-space:normal}
+ #works .project-grid{grid-template-columns:1fr;gap:18px}#works .featured-project{grid-template-columns:1fr}
+ #works .featured-project .project-visual{min-height:0;aspect-ratio:16/9}
+ .project-drawer{width:calc(100vw - 20px);max-height:93dvh}
+ .drawer-content{display:block;overflow-y:auto}
+ .drawer-spread-left{padding:20px 20px 23px;border-right:0;border-bottom:1px solid #D9D0C4;overflow:visible}
+ .drawer-spread-right{padding:24px 22px 30px;max-height:none;overflow:visible}
+ .drawer-spread-left .drawer-project-visual{max-height:240px}
+ .drawer-pagination{padding:12px 14px}.drawer-pagination button{padding:8px 10px;font-size:11px}
+ .about-page{padding:26px 22px;background:#FFFDF8}.essay-copy{display:block}
+ .essay-section,.biography-index{margin-top:28px}.biography-index{padding:24px 0 0;border-left:0;border-top:1px solid #E5DDD1}
+ #contact .contact{padding:30px 22px;flex-direction:column;align-items:flex-start}
+}
+@media(max-width:420px){
+ .hero{padding:24px 18px}.author-photo{width:84px;height:84px;flex-basis:84px}
+ .author-keywords span{font-size:8px}.author-phrase{font-size:16px}
+ .drawer-spread-left{padding:17px}.drawer-spread-right{padding:21px 18px 25px}.drawer-spread-right h3{font-size:25px}
+}
 </style>
 </head>
 <body>
@@ -353,7 +429,7 @@ section{padding-bottom:30px}
       <summary>세부 기여 내용</summary>
       <div class="detail-content">
         <h4>상황 및 문제</h4>
-        <p>동아리의 일상과 멤버들의 개성을 담은 브이로그를 팀원들과 함께 기획·촬영하고, 편집 방향과 역할을 조율해 완성도 있는 영상으로 제작해야 했습니다.</p>
+        <p>남녀 주인공의 영혼이 바뀌는 설정을 중심으로 로맨스 코미디를 구성하며, 설정의 재미가 인물 관계와 장면 속 갈등·웃음으로 이어지도록 서사를 설계해야 했습니다.</p>
         <h4>저의 역할과 실행</h4>
         <p>저는 메인 각본가로서 전체 인물 관계와 플롯을 설계하고 대본을 집필했습니다. 보조작가가 작성한 일부 장면이 전체 톤앤매너와 어긋나는 부분을 발견해 캐릭터 성격이 일관되게 드러나도록 대사와 장면 흐름을 수정·보완했습니다. 예를 들어 동준의 몸에 들어간 예원이 짝사랑하던 동현의 땀 냄새에 환상이 깨지면서도 정체를 숨기려 안절부절못하는 S#19 장면을 통해 인물의 상황과 코미디를 함께 살렸습니다.</p>
         <h4>결과 및 평가</h4>
@@ -549,7 +625,7 @@ section{padding-bottom:30px}
     </section>
   </main>
 
-  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div><aside class="project-drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true"><div class="drawer-header"><span class="drawer-kicker" id="drawerArchiveLabel">BOOK ARCHIVE · p. 01</span><button class="drawer-close" type="button" aria-label="상세 패널 닫기">×</button></div><div class="drawer-content"><div class="drawer-kicker" id="drawerKicker">SELECTED WORK</div><h3 id="drawerTitle"></h3><div id="drawerBody"></div><nav class="drawer-pagination" aria-label="작품 이동"><button type="button" class="drawer-prev">← 이전 작품</button><span class="drawer-page-count" aria-live="polite">01 / 05</span><button type="button" class="drawer-next">다음 작품 →</button></nav></div></aside>
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div><aside class="project-drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true"><div class="drawer-header"><span class="drawer-kicker" id="drawerArchiveLabel">BOOK ARCHIVE · p. 01</span><button class="drawer-close" type="button" aria-label="상세 패널 닫기">×</button></div><div class="drawer-content"><div class="drawer-spread-left" id="drawerVisual"></div><div class="drawer-spread-right"><div class="drawer-kicker" id="drawerKicker">SELECTED WORK</div><h3 id="drawerTitle"></h3><div id="drawerBody"></div></div></div><nav class="drawer-pagination" aria-label="작품 이동"><button type="button" class="drawer-prev">← 이전 작품</button><span class="drawer-page-count" aria-live="polite">01 / 05</span><button type="button" class="drawer-next">다음 작품 →</button></nav></aside>
   <footer class="wrap colophon">
     <span>2026 초판 발행 · 기획·집필 윤지희</span>
     <span>STORY &amp; CHARACTER IP ARCHIVE</span>
@@ -585,6 +661,7 @@ section{padding-bottom:30px}
       const kick=document.getElementById('drawerKicker');
       const archiveLabel=document.getElementById('drawerArchiveLabel');
       const body=document.getElementById('drawerBody');
+      const visual=document.getElementById('drawerVisual');
       const close=drawer.querySelector('.drawer-close');
       const prev=drawer.querySelector('.drawer-prev');
       const next=drawer.querySelector('.drawer-next');
@@ -609,7 +686,19 @@ section{padding-bottom:30px}
         archiveLabel.textContent='BOOK ARCHIVE · '+(card.querySelector('.project-number')?.textContent||'p. 01');
         kick.textContent=(card.querySelector('.project-number')?.textContent||'')+' / '+(card.querySelector('.project-type')?.textContent||'SELECTED WORK');
         title.textContent=card.querySelector('h3')?.textContent||'';
-        body.innerHTML=template.innerHTML;
+        body.innerHTML='<p class="drawer-summary"></p>'+template.innerHTML;
+        const summary=body.querySelector('.drawer-summary');
+        summary.textContent=card.querySelector('.project-desc')?.textContent||'';
+        body.querySelector('summary')?.remove();
+        visual.innerHTML='';
+        const visualNode=card.querySelector('.project-visual')?.cloneNode(true);
+        if(visualNode){visualNode.classList.add('drawer-project-visual');visual.appendChild(visualNode);}
+        const roleNode=card.querySelector('.role')?.cloneNode(true);
+        if(roleNode)visual.appendChild(roleNode);
+        const tagsNode=card.querySelector('.project-tags')?.cloneNode(true);
+        if(tagsNode)visual.appendChild(tagsNode);
+        const metaNode=card.querySelector('.project-meta')?.cloneNode(true);
+        if(metaNode)visual.appendChild(metaNode);
         drawer.querySelector('.drawer-content').scrollTop=0;
         updateNavigation();
         drawer.classList.add('is-open');bg.classList.add('is-open');
