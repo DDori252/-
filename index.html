@@ -13,7 +13,7 @@
       --paper: #f7f6f2;
       --surface: #fffefa;
       --ink: #252820;
-      --muted: #777b70;
+      --muted: #555b51;
       --line: #e5e5dc;
       --sage: #b8c9ad;
       --sage-dark: #52664b;
@@ -117,7 +117,7 @@
       border-radius: 5px; background: var(--sage-pale); color: var(--sage-dark);
       font-size: 12px; font-weight: 800; letter-spacing: -.02em;
     }
-    .project-desc { margin: 0; min-height: 50px; font-size: 13px; line-height: 1.8; color: #4d5148; }
+    .project-desc { margin: 0; min-height: 50px; font-size: 13px; line-height: 1.8; color: #343a31; }
     .project-meta { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
     .chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px; font-size: 10px; color: var(--muted); }
     .project-detail { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 13px; }
@@ -130,7 +130,7 @@
     .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: start; }
     .about-intro { font-size: 25px; line-height: 1.55; letter-spacing: -.045em; font-weight: 600; }
     .about-intro span { color: var(--sage-dark); }
-    .about-copy { color: #60645a; font-size: 14px; line-height: 1.95; }
+    .about-copy { color: #454b42; font-size: 14px; line-height: 1.95; }
     .about-copy p { margin: 0 0 17px; }
     .skill-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
     .skill { background: var(--sage-pale); color: var(--sage-dark); padding: 8px 13px; border-radius: 999px; font-size: 11px; font-weight: 700; }
@@ -152,12 +152,12 @@
     .creative-entry span { color:#555a50; font-size:12px; }
     .contact { background: #e9eee4; border-radius: 22px; padding: 48px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
     .contact h2 { font-size: clamp(30px, 4vw, 42px); }
-    .contact p { color: #626b5b; font-size: 13px; margin: 12px 0 0; }
+    .contact p { color: #454e41; font-size: 13px; margin: 12px 0 0; }
     .email {
       display: inline-flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--sage-dark);
       padding: 9px 0; font-size: 14px; font-weight: 700; color: var(--sage-dark); white-space: nowrap;
     }
-    footer { padding: 28px 0 38px; color: #92968c; font-size: 10px; letter-spacing: .08em; display: flex; justify-content: space-between; }
+    footer { padding: 28px 0 38px; color: #666d61; font-size: 10px; letter-spacing: .08em; display: flex; justify-content: space-between; }
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, 560px); }
       header { height: 68px; }
@@ -206,7 +206,7 @@
           <h1>윤지희</h1>
         </div>
         <div class="hero-intro">
-          <p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장하고,<br>사람들의 흥미를 이끄는 <span class="highlight-phrase">콘텐츠를 기획</span>합니다.</p>
+          <p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장하고,<br>사람들이 몰입할 이야기를 만들고 <span class="highlight-phrase">콘텐츠로 확장</span>합니다.</p>
           <p class="hero-sub">CHARACTER IP · STORYTELLING · CONTENT PLANNING</p>
           <div class="portfolio-highlights"><span><b>STORY</b> 메인 각본·스토리 구성</span><span><b>PLANNING</b> 콘텐츠 기획·섭외</span><span><b>PRODUCTION</b> 촬영·편집·출연</span></div>
         </div>
@@ -292,6 +292,19 @@
               </details>
             </div>
           </article>
+<article class="project">
+<div class="project-visual"><span class="visual-label">SERVICE · UI/UX</span><img class="project-thumb" src="ecoshot-ui.jpg" alt="에코샷 AI 화장품 공병 분리배출 서비스 Figma 모바일 화면" loading="lazy"></div>
+<div class="project-body">
+<div class="project-top"><span class="project-type">SERVICE PLANNING · UI/UX DESIGN</span><span class="project-number">05</span></div>
+<h3>에코샷(EcoShot)</h3><div class="role">서비스 기획 · UI/UX 디자인 · 프로토타입</div>
+<p class="project-desc">화장품 용기의 재질과 분리배출 방법을 안내하고, 공병 회수 참여까지 연결하는 친환경 실천 서비스를 기획했습니다.</p>
+<div class="project-meta"><span class="chip">개인 프로젝트</span><span class="chip">Figma</span><span class="chip">프로토타입 구현</span></div>
+<details class="project-detail"><summary>세부 기여 내용</summary><div class="detail-content">
+<strong>기획 배경</strong> 화장품 용기는 본체와 펌프 등 부속품의 재질이 달라 분리배출 방법을 한눈에 파악하기 어렵다는 점에 주목했습니다.<br>
+<strong>서비스 설계</strong> 재활용 마크 촬영을 우선 안내하고, 마크가 없거나 복합재질인 경우에는 AI 사진 인식으로 분리배출 정보를 제공하는 흐름을 구상했습니다.<br>
+<strong>화면·사용자 흐름</strong> Figma로 촬영, 재질 확인, 부속품별 분리배출 안내, 인근 공병 회수처 확인과 방문 인증 화면을 구성하고 주요 사용자 흐름을 프로토타입으로 구현했습니다.<br>
+<strong>기획 의도</strong> 단순 정보 제공에서 끝나지 않고 회수처 탐색과 참여 보상까지 이어지도록 기능을 연결했습니다.
+</div></details></div></article>
         </div>
       </div>
     </section>
@@ -311,8 +324,8 @@
             </div>
           </div>
           <div class="about-copy">
-            <p>문예창작을 공부하며 인물과 이야기의 구조를 다졌고, 미디어앤아트테크놀로지 전공에서 아이디어를 영상과 디지털 콘텐츠로 구현하는 경험을 쌓았습니다.</p>
-            <p>인물의 성격과 관계에서 출발해 사람들이 몰입할 만한 이야기를 만드는 데 관심이 있습니다. 각본 집필과 콘텐츠 기획·제작 경험을 바탕으로, 기획 의도를 실제 결과물로 연결하는 역량을 키우고 있습니다.</p>
+            <p>문예창작학과에서 웹소설·소설·시나리오를 창작하며 인물과 이야기의 구조를 익혔고, 미디어앤아트테크놀로지학과로 전공을 확장해 아이디어를 영상과 디지털 서비스로 구현하는 과정을 경험했습니다.</p>
+            <p>영화제 메인 각본을 집필하며 인물 관계와 사건의 흐름을 구성했고, 영상 콘텐츠에서는 진행 포맷 기획·외부 참여자 섭외·출연·촬영·편집까지 경험했습니다. 개인 프로젝트 에코샷에서는 Figma로 화면과 사용자 흐름을 설계했습니다. 이야기의 재미를 고민하는 힘에 실제 구현 과정을 이해하는 시각을 더해, 캐릭터의 매력을 콘텐츠로 확장하는 기획자가 되고자 합니다.</p>
             <div class="about-subhead">EDUCATION</div>
             <div class="education-list">
               <div class="education-item"><span class="education-date">2025.03 — 2027.02</span><div><strong>명지대학교</strong><span>미디어앤아트테크놀로지학과 · 졸업 예정</span></div></div>
