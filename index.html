@@ -86,6 +86,67 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
  .project-visual,.featured-project .project-visual{width:100%;aspect-ratio:16/9;height:auto;min-height:0;border-radius:16px}
  .featured-project{grid-template-columns:1fr}
 }
+
+/* Editorial book-layout refinements */
+.hero{grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.hero-art{width:100%;max-width:none}
+.author-dossier{width:100%;max-width:none;padding:40px 36px}
+.author-photo{width:135px;height:135px;flex:0 0 135px;object-fit:cover;object-position:center 20%;border:1px solid #D8D0C5;outline:1px solid #E9E1D6;outline-offset:4px}
+.author-profile-row{gap:22px;padding:24px 0}
+.hero-main{width:100%;max-width:480px;margin:0 auto}
+.hero-copy{max-width:480px;width:100%;font-size:clamp(1.45rem,2.1vw,1.85rem);line-height:1.85}
+.hero-intro{width:100%;max-width:480px}
+.project{box-shadow:0 2px 0 #fff,0 4px 0 #E9E1D6,0 6px 0 #F4EFE8,0 9px 20px rgba(42,35,27,.045)}
+.project:hover{box-shadow:0 2px 0 #fff,0 4px 0 #E9E1D6,0 6px 0 #F4EFE8,0 11px 24px rgba(42,35,27,.07)}
+.project-drawer{border-radius:22px;box-shadow:0 2px 0 #fff,0 5px 0 #E9E1D6,0 12px 40px rgba(24,26,31,.14)}
+.drawer-header{padding:22px 30px;background:#fff}
+.drawer-header .drawer-kicker{font:italic 600 14px var(--serif);letter-spacing:.1em;color:var(--coral)}
+.about-page{background:#fff;border:1px solid #E5DFD5;border-radius:24px;padding:48px;box-shadow:0 2px 0 #fff,0 5px 0 #E9E1D6,0 8px 22px rgba(42,35,27,.045)}
+.essay-copy{max-width:none;color:var(--slate);font-size:15px;line-height:2}
+.essay-running-head{display:flex;justify-content:space-between;gap:20px;padding-bottom:15px;margin-bottom:28px;border-bottom:1px solid var(--line);color:var(--teal);font:700 10px var(--sans);letter-spacing:.15em}
+.essay-section{margin:0 0 30px}
+.essay-section h3{margin:0 0 13px;padding-bottom:10px;border-bottom:1px solid #EAE5DD;color:var(--ink);font:700 20px/1.5 var(--editorial);letter-spacing:-.04em}
+.essay-section p{margin:0}
+.essay-opening::first-letter{float:left;margin:.08em .13em 0 0;color:var(--coral);font:700 2.6rem/.9 var(--editorial)}
+.essay-highlight{padding:0 .08em;background:linear-gradient(transparent 55%,rgba(217,93,57,.19) 55%,rgba(217,93,57,.19) 94%,transparent 94%);color:var(--ink);font-family:var(--editorial);font-weight:700}
+.biography-index{margin-top:42px;padding-top:27px;border-top:1px solid #DCD5CA}
+.biography-index .about-subhead{margin-top:20px;padding-bottom:12px;border-bottom:1px solid #DCD5CA;color:var(--teal);font:700 11px var(--sans);letter-spacing:.16em}
+.biography-index .education-item{padding:16px 0}
+.biography-index .skill-groups{gap:12px;padding-top:17px}
+.biography-index .skill-group{border-radius:12px;box-shadow:none;background:#FCFAF7}
+.biography-index .creative-entry{margin-top:18px;background:#FCFAF7}
+#contact{padding:110px 0 90px}
+#contact .contact{width:min(760px,100%);margin:0 auto;padding:48px;border-radius:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:30px;background:#E9F0ED}
+#contact .contact>div:first-child{width:100%}
+#contact .contact h2{white-space:normal;max-width:100%;margin-top:12px}
+#contact .contact p{margin-top:18px}
+#contact .contact-actions{align-items:center;gap:24px;margin:0}
+#contact .email{margin-top:0}
+#contact .copy-email{margin-top:0}
+#contact .copy-feedback{min-height:18px}
+@media(max-width:768px){
+ .hero{grid-template-columns:1fr;gap:30px}
+ .author-dossier{padding:28px 24px}
+ .author-photo{width:108px;height:108px;flex-basis:108px}
+ .author-profile-row{gap:18px}
+ .hero-main{max-width:480px}
+ .hero-copy{font-size:clamp(1.45rem,5.2vw,1.85rem)}
+ .about-page{padding:30px 24px}
+ .essay-section h3{font-size:18px}
+ #contact{padding:76px 0 64px}
+ #contact .contact{padding:34px 24px;gap:25px}
+ #contact .contact-actions{gap:22px}
+}
+@media(max-width:420px){
+ .author-dossier{padding:24px 19px}
+ .author-profile-row{gap:15px}
+ .author-photo{width:108px;height:108px;flex-basis:108px}
+ .author-keywords span{font-size:9px}
+ .about-page{padding:25px 19px}
+ .essay-running-head{font-size:9px}
+ .essay-section h3{font-size:17px}
+}
+
 </style>
 </head>
 <body>
@@ -164,7 +225,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
           <a class="project-link" href="https://youtu.be/jBv_4QR-tR4?si=SR9j9ctKsMCyVKc0" target="_blank" rel="noopener noreferrer">영화제 출품작 보기 ↗</a>
         </div>
       </div>
-    </template><button class="detail-open" type="button">상세 기획안 보기 <span aria-hidden="true">→</span></button>
+    </template><button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
   </div>
 </article></div><div class="grid-label">SELECTED PROJECTS / 02—05</div><div class="project-grid"><article class="project">
   <div class="project-visual">
@@ -188,7 +249,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         <p>동아리 유튜브 채널 업로드 후 조회수 188회를 기록했습니다. 출연자 간 티키타카와 돌발 반응이 살아났다는 긍정적인 피드백을 얻었습니다.</p>
         <div class="project-links"><a class="project-link" href="https://youtu.be/e-gYpsXrD9o?si=B9UHEs3xJIlAPwy4" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
       </div>
-    </template><button class="detail-open" type="button">상세 기획안 보기 <span aria-hidden="true">→</span></button>
+    </template><button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
   </div>
 </article>
 <article class="project">
@@ -231,7 +292,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         <p>저는 브랜드 전략과 서비스 경험을 구체화하고, 총 28개 화면의 Figma 인터랙티브 프로토타입으로 주요 사용자 흐름을 시각화했습니다. 브랜드 런칭 단계에서는 첫 달 다운로드 10,000건과 전환율 15% 이상을 목표 KPI로 설정했으며, 이는 실제 달성 실적이 아닌 기획 단계의 목표 수치입니다.</p>
         <div class="project-links"><a class="project-link" href="https://www.figma.com/design/mCCxqraQZJIKONZLOGjkPu/%EA%B8%B0%EB%A7%90?node-id=0-1&amp;t=1LWlqt9qupT6pwCr-1" target="_blank" rel="noopener noreferrer">Figma 프로토타입 보기 ↗</a><a class="project-link" href="./ecoshot-figma.pdf" target="_blank" rel="noopener noreferrer">Figma 화면 설계서 보기 (PDF) ↗</a></div>
       </div>
-    </template><button class="detail-open" type="button">상세 기획안 보기 <span aria-hidden="true">→</span></button>
+    </template><button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
   </div>
 </article>
 <article class="project">
@@ -256,7 +317,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         <p>유튜브 업로드 후 조회수 61회를 기록했습니다. 팀원들과 협업해 촬영한 영상을 메인 편집자로 완성하고 유튜브 업로드까지 진행하며 협업 기반의 콘텐츠 제작 과정을 경험했습니다.</p>
         <div class="project-links"><a class="project-link" href="https://youtu.be/oIfBSdqCpT0?si=QEQPGBx5YHTKeA2o" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
       </div>
-    </template><button class="detail-open" type="button">상세 기획안 보기 <span aria-hidden="true">→</span></button>
+    </template><button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
   </div>
 </article>
 <article class="project">
@@ -281,7 +342,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         <p>유튜브 조회수 102회를 기록했으며, 적극적인 현장 호흡과 리액션이 영상의 재미를 살렸다는 제작진 피드백을 받았습니다.</p>
         <div class="project-links"><a class="project-link" href="https://youtu.be/puoaImyInEQ?si=2qHK8qMu_5l01Xix" target="_blank" rel="noopener noreferrer">유튜브 영상 보기 ↗</a></div>
       </div>
-    </template><button class="detail-open" type="button">상세 기획안 보기 <span aria-hidden="true">→</span></button>
+    </template><button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
   </div>
 </article></div>
         </div>
@@ -293,34 +354,37 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         <div class="section-head">
           <div><div class="section-kicker">CHAPTER 02 — ABOUT THE AUTHOR</div><h2>이야기의 매력을 발견합니다.</h2></div>
         </div>
-        <div class="about-grid">
-          <div>
+        <div class="about-page">
+          <div class="about-copy essay-copy">
+            <div class="essay-running-head"><span>AUTHOR’S ESSAY</span><span>BIOGRAPHY &amp; INDEX</span></div>
+            <div class="essay-section">
+              <h3>01. 서사의 뼈대에서 화면의 구현까지</h3>
+              <p class="essay-opening">문예창작학과에서 웹소설·소설·시나리오를 창작하며 인물과 이야기의 구조를 익혔고, 미디어앤아트테크놀로지학과로 전공을 확장해 아이디어를 영상과 디지털 서비스로 구현하는 과정을 경험했습니다.</p>
             </div>
-            <p class="about-intro">캐릭터와 이야기의 매력을 발견해<br><span>사람들이 좋아할 이유</span>를 만듭니다.</p>
-            <div class="skill-list">
-              <span class="skill">Storytelling</span><span class="skill">Character Insight</span>
-              <span class="skill">Content Planning</span><span class="skill">Scriptwriting</span>
-              <span class="skill">Video Production</span>
+            <div class="essay-section">
+              <h3>02. 캐릭터의 매력을 콘텐츠로 확장하는 힘</h3>
+              <p>영화제 메인 각본을 집필하며 인물 관계와 사건의 흐름을 구성했고, 영상 콘텐츠에서는 진행 포맷 기획·참여자 섭외·출연·촬영·편집까지 경험했습니다. 개인 프로젝트 에코샷에서는 Figma로 화면과 사용자 흐름을 설계했습니다. <span class="essay-highlight">이야기의 재미를 고민하는 힘에 실제 구현 과정을 이해하는 시각을 더해, 캐릭터의 매력을 콘텐츠로 확장하는 기획자가 되고자 합니다.</span></p>
             </div>
-          </div>
-          <div class="about-copy">
-            <p>문예창작학과에서 웹소설·소설·시나리오를 창작하며 인물과 이야기의 구조를 익혔고, 미디어앤아트테크놀로지학과로 전공을 확장해 아이디어를 영상과 디지털 서비스로 구현하는 과정을 경험했습니다.</p>
-            <p>영화제 메인 각본을 집필하며 인물 관계와 사건의 흐름을 구성했고, 영상 콘텐츠에서는 진행 포맷 기획·외부 참여자 섭외·출연·촬영·편집까지 경험했습니다. 개인 프로젝트 에코샷에서는 Figma로 화면과 사용자 흐름을 설계했습니다. 이야기의 재미를 고민하는 힘에 실제 구현 과정을 이해하는 시각을 더해, 캐릭터의 매력을 콘텐츠로 확장하는 기획자가 되고자 합니다.</p>
-            <p>기존 캐릭터 IP 분석 및 데이터 기반 기획 역량을 강화하기 위해 최근 숏폼 채널 운영과 인사이트 분석을 병행하고 있습니다. 완성도를 높이려다 작업 시간이 길어지는 단점을 보완하기 위해 단계별 마감 일정을 나누어 관리하고, 최종 제출 전 사전 검토 시간을 별도로 확보해 실행하고 있습니다.</p>
-            <div class="about-subhead">EDUCATION</div>
-            <div class="education-list">
-              <div class="education-item"><span class="education-date">2025.03 — 2027.02</span><div><strong>명지대학교</strong><span>미디어앤아트테크놀로지학과 · 졸업 예정</span></div></div>
-              <div class="education-item"><span class="education-date">2020.03 — 2025.02</span><div><strong>명지전문대학</strong><span>문예창작학과 · 졸업</span></div></div>
+            <div class="essay-section">
+              <h3>03. 데이터 감각과 단단한 마감 루틴</h3>
+              <p>기존 캐릭터 IP 분석 및 데이터 기반 기획 역량을 강화하기 위해 최근 숏폼 채널 운영과 인사이트 분석을 병행하고 있습니다. 완성도를 높이려다 작업 시간이 길어지는 단점을 보완하기 위해 단계별 마감 일정을 나누어 관리하고, 최종 제출 전 사전 검토 시간을 별도로 확보해 실행하고 있습니다.</p>
             </div>
-            <div class="about-subhead skills-heading">SKILLS &amp; CERTIFICATION</div>
-            <div class="skill-groups">
-              <div class="skill-group"><b>STORY &amp; PLANNING</b><span>스토리 구성 · 각본 집필 · 콘텐츠 기획</span></div>
-              <div class="skill-group"><b>VIDEO &amp; DESIGN</b><span>Premiere Pro <em>중급</em> · After Effects <em>초급</em></span></div>
-              <div class="skill-group"><b>UI/UX DESIGN</b><span>Figma · 화면 구성 · 프로토타입 제작 · 사용자 흐름 설계</span></div>
-              <div class="skill-group"><b>DOCUMENT</b><span>한글(HWP) <em>중급</em> · PowerPoint <em>중급</em></span></div>
-              <div class="skill-group"><b>CERTIFICATE</b><span>멀티미디어콘텐츠제작전문가</span></div>
+            <div class="biography-index">
+              <div class="about-subhead">EDUCATION</div>
+              <div class="education-list">
+                <div class="education-item"><span class="education-date">2025.03 — 2027.02</span><div><strong>명지대학교</strong><span>미디어앤아트테크놀로지학과 · 졸업 예정</span></div></div>
+                <div class="education-item"><span class="education-date">2020.03 — 2025.02</span><div><strong>명지전문대학</strong><span>문예창작학과 · 졸업</span></div></div>
+              </div>
+              <div class="about-subhead skills-heading">SKILLS &amp; CERTIFICATION</div>
+              <div class="skill-groups">
+                <div class="skill-group"><b>STORY &amp; PLANNING</b><span>스토리 구성 · 각본 집필 · 콘텐츠 기획</span></div>
+                <div class="skill-group"><b>VIDEO &amp; DESIGN</b><span>Premiere Pro <em>중급</em> · After Effects <em>초급</em></span></div>
+                <div class="skill-group"><b>UI/UX DESIGN</b><span>Figma · 화면 구성 · 프로토타입 제작 · 사용자 흐름 설계</span></div>
+                <div class="skill-group"><b>DOCUMENT</b><span>한글(HWP) <em>중급</em> · PowerPoint <em>중급</em></span></div>
+                <div class="skill-group"><b>CERTIFICATE</b><span>멀티미디어콘텐츠제작전문가</span></div>
+              </div>
+              <div class="creative-entry"><b>CREATIVE WORK</b><span>2023 부산일보 신춘문예 희곡 부문 응모 · 「의뢰인」</span></div>
             </div>
-            <div class="creative-entry"><b>CREATIVE WORK</b><span>2023 부산일보 신춘문예 희곡 부문 응모 · 「의뢰인」</span></div>
           </div>
         </div>
       </div>
@@ -340,7 +404,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
     </section>
   </main>
 
-  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div><aside class="project-drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true"><div class="drawer-header"><span class="drawer-kicker">PROJECT NOTES / DETAIL</span><button class="drawer-close" type="button" aria-label="상세 패널 닫기">×</button></div><div class="drawer-content"><div class="drawer-kicker" id="drawerKicker">SELECTED WORK</div><h3 id="drawerTitle"></h3><div id="drawerBody"></div><nav class="drawer-pagination" aria-label="작품 이동"><button type="button" class="drawer-prev">← 이전 작품</button><span class="drawer-page-count" aria-live="polite">01 / 05</span><button type="button" class="drawer-next">다음 작품 →</button></nav></div></aside>
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div><aside class="project-drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true"><div class="drawer-header"><span class="drawer-kicker" id="drawerArchiveLabel">BOOK ARCHIVE · p. 01</span><button class="drawer-close" type="button" aria-label="상세 패널 닫기">×</button></div><div class="drawer-content"><div class="drawer-kicker" id="drawerKicker">SELECTED WORK</div><h3 id="drawerTitle"></h3><div id="drawerBody"></div><nav class="drawer-pagination" aria-label="작품 이동"><button type="button" class="drawer-prev">← 이전 작품</button><span class="drawer-page-count" aria-live="polite">01 / 05</span><button type="button" class="drawer-next">다음 작품 →</button></nav></div></aside>
   <footer class="wrap colophon">
     <span>2026 초판 발행 · 기획·집필 윤지희</span>
     <span>STORY &amp; CHARACTER IP ARCHIVE</span>
@@ -374,6 +438,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
       const drawer=document.getElementById('projectDrawer');
       const title=document.getElementById('drawerTitle');
       const kick=document.getElementById('drawerKicker');
+      const archiveLabel=document.getElementById('drawerArchiveLabel');
       const body=document.getElementById('drawerBody');
       const close=drawer.querySelector('.drawer-close');
       const prev=drawer.querySelector('.drawer-prev');
@@ -396,6 +461,7 @@ h2{max-width:none;width:100%;font-size:clamp(1.75rem,2.6vw,2.25rem);white-space:
         const card=cards[index],template=card.querySelector('.project-detail-template');
         if(!template)return;
         current=index;if(button)last=button;
+        archiveLabel.textContent='BOOK ARCHIVE · '+(card.querySelector('.project-number')?.textContent||'p. 01');
         kick.textContent=(card.querySelector('.project-number')?.textContent||'')+' / '+(card.querySelector('.project-type')?.textContent||'SELECTED WORK');
         title.textContent=card.querySelector('h3')?.textContent||'';
         body.innerHTML=template.innerHTML;
