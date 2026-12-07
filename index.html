@@ -376,6 +376,43 @@ header{background:rgba(250,247,242,.96)}
 .hero-feature-link{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:9px 0;border-bottom:1px solid var(--coral);color:var(--coral);font:700 13px var(--editorial);transition:gap .2s ease}
 .hero-feature-link:hover{gap:16px}
 @media(max-width:768px){.hero-feature-link{margin-top:18px;font-size:12px}}
+
+/* Chapter 02 reading order: left page top-to-bottom, then right page */
+#about .essay-copy{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:62px;row-gap:30px}
+#about .essay-running-head{grid-column:1/-1;grid-row:1}
+#about .essay-section:nth-of-type(2){grid-column:1;grid-row:2}
+#about .essay-section:nth-of-type(3){grid-column:1;grid-row:3}
+#about .essay-section:nth-of-type(4){grid-column:2;grid-row:2}
+#about .biography-index{grid-column:2;grid-row:3;align-self:start;padding-left:28px;border-left:1px solid #E5DDD1}
+.hero-copy{max-width:560px;width:100%;font-size:clamp(24px,2.25vw,29px);line-height:1.78;letter-spacing:-.06em;text-wrap:pretty}
+.hero-copy .highlight-phrase{white-space:nowrap}
+#works .project-visual,
+#works .featured-project .project-visual{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:auto;min-height:0;aspect-ratio:16/9;
+  padding:10px;overflow:hidden;border-radius:16px;background:#F1EDE5;
+}
+#works .project-thumb,
+#works .featured-project .project-thumb{
+  display:block;width:92%;height:92%;max-width:92%;max-height:92%;
+  object-fit:contain;object-position:center center;border-radius:8px;
+}
+@media(max-width:900px){
+ #about .essay-copy{column-gap:34px;row-gap:25px}
+ #about .biography-index{padding-left:20px}
+ .hero-copy{font-size:clamp(23px,2.6vw,27px)}
+}
+@media(max-width:768px){
+ #about .essay-copy{display:flex;flex-direction:column;gap:0}
+ #about .essay-running-head{order:0}
+ #about .essay-section:nth-of-type(2){order:1}
+ #about .essay-section:nth-of-type(3){order:2}
+ #about .essay-section:nth-of-type(4){order:3}
+ #about .biography-index{order:4;padding:24px 0 0;border-left:0;border-top:1px solid #E5DDD1}
+ .hero-copy{max-width:100%;font-size:clamp(21px,5.1vw,26px);line-height:1.8}
+ #works .project-visual,#works .featured-project .project-visual{padding:9px}
+ #works .project-thumb,#works .featured-project .project-thumb{width:94%;height:94%;max-width:94%;max-height:94%}
+}
 </style>
 </head>
 <body>
@@ -416,7 +453,7 @@ header{background:rgba(250,247,242,.96)}
   </div>
 </aside>
 <div class="hero-main"><div class="hero-identity"><div><div class="hero-name"><h1>윤지희</h1></div><p class="hero-target">캐릭터 IP 콘텐츠 기획작가 <span>| Character IP Content Planner</span></p></div></div><div class="hero-intro">
-<p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장해,<br>사람들이 캐릭터를 좋아할 이유를 만드는 <span class="highlight-phrase">콘텐츠를 기획</span>합니다.</p>
+<p class="hero-copy">캐릭터의 성격과 세계관을<br><strong>매력적인 이야기</strong>로 확장해,<br>사람들이 캐릭터를 좋아할 이유를<br>만드는 <span class="highlight-phrase">콘텐츠를 기획합니다.</span></p>
 <p class="hero-sub">CHARACTER IP · STORYTELLING · CONTENT PLANNING</p>
 <a class="hero-feature-link" href="#featured-project">대표작 · 디비전 영화제 보기 <span aria-hidden="true">↗</span></a></div></div></div>
     <div class="book-folio hero-folio" aria-label="페이지 1"><span>- 1 -</span></div>
