@@ -360,6 +360,18 @@ header{background:rgba(250,247,242,.96)}
  .author-keywords span{font-size:8px}.author-phrase{font-size:16px}
  .drawer-spread-left{padding:17px}.drawer-spread-right{padding:21px 18px 25px}.drawer-spread-right h3{font-size:25px}
 }
+
+/* Keep the featured work's image and keywords together on the left page */
+#works .featured-project{grid-template-areas:"visual body" "tags body"}
+#works .featured-project .project-visual{grid-area:visual}
+#works .featured-project .project-tags{grid-area:tags}
+#works .featured-project .project-body{grid-area:body}
+.drawer-content{flex:1;min-height:0}
+.drawer-spread-left{max-height:calc(min(88dvh,940px) - 122px)}
+@media(max-width:768px){
+ #works .featured-project{grid-template-areas:"visual" "tags" "body"}
+ .drawer-spread-left{max-height:none}
+}
 </style>
 </head>
 <body>
