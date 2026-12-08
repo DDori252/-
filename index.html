@@ -33,7 +33,7 @@
       scroll-padding-top: 84px;
     }
 
-    body {
+   body {
       margin: 0;
       background-color: var(--paper);
       background-image:
@@ -44,7 +44,6 @@
       color: var(--ink);
       line-height: 1.78;
       word-break: keep-all;
-      overflow-x: hidden;
     }
 
     body.drawer-open {
@@ -1842,18 +1841,23 @@
   </footer>
 
   <script>
-   (function () {
+  (function () {
       const bar = document.getElementById('readingProgress');
       function update() {
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+        const scrollTop = Math.max(
+          window.scrollY || 0,
+          document.documentElement.scrollTop || 0,
+          document.body.scrollTop || 0
+        );
         const docHeight = Math.max(
           document.body.scrollHeight,
           document.documentElement.scrollHeight
         );
-        const max = docHeight - window.innerHeight;
+        const max = docHeight - document.documentElement.clientHeight;
         const value = max > 0 ? (scrollTop / max) * 100 : 0;
         bar.style.width = Math.min(100, Math.max(0, value)) + '%';
       }
+      document.addEventListener('scroll', update, { passive: true, capture: true });
       window.addEventListener('scroll', update, { passive: true });
       window.addEventListener('resize', update);
       window.addEventListener('load', update);
