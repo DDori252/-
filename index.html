@@ -13,7 +13,7 @@
       --paper: #FAF7F2;
       --card: #FFFDF8;
       --ink: #181A1F;
-      --slate: #3E434D;
+      --slate: #2C3038;
       --line: #E4DCCF;
       --gutter: #D8CEC0;
       --teal: #1B5E63;
@@ -105,11 +105,11 @@
 
     .nav-links {
       display: flex;
-      gap: 34px;
-      font-size: 11px;
+      gap: 42px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.16em;
-      color: var(--slate);
+      color: var(--ink);
     }
 
     .nav-links a:hover {
@@ -119,6 +119,7 @@
     /* 공통 양면 책 스프레드(Open Book Spread) 컨테이너 */
     .book-spread {
       position: relative;
+      padding-bottom: 56px;
       border: 1px solid #DED5C9;
       border-radius: 3px;
       background: linear-gradient(
@@ -156,11 +157,41 @@
       pointer-events: none;
     }
 
-    /* PAGE 01: Hero Open Book */
+    /* 실제 단행본 안쪽 좌·우 하단 쪽번호 */
+    .book-page-num {
+      position: absolute;
+      bottom: 18px;
+      font-style: italic;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #2C3038;
+      pointer-events: none;
+    }
+
+    .book-page-num.left {
+      left: 36px;
+    }
+
+    .book-page-num.right {
+      right: 36px;
+    }
+
+    .book-page-num.left::before {
+      content: "— ";
+      color: var(--coral);
+    }
+
+    .book-page-num.right::after {
+      content: " —";
+      color: var(--coral);
+    }
+
+    /* PAGE 01–02: Hero Open Book */
     .hero {
       width: min(1160px, calc(100% - 64px));
-      margin: 48px auto 34px;
-      padding: 52px 48px 48px;
+      margin: 48px auto 44px;
+      padding: 52px 48px 64px;
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 0;
@@ -186,7 +217,7 @@
       align-items: center;
       gap: 9px;
       color: var(--teal);
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 0.14em;
     }
@@ -202,6 +233,7 @@
       color: var(--slate);
       font-style: italic;
       font-size: 11px;
+      font-weight: 700;
       letter-spacing: 0.05em;
       white-space: nowrap;
     }
@@ -237,25 +269,26 @@
     .author-keywords {
       display: flex;
       flex-wrap: nowrap;
-      gap: 4px;
+      gap: 5px;
       white-space: nowrap;
     }
 
     .author-keywords span {
       display: inline-flex;
-      padding: 4px 6px;
-      border: 1px solid var(--line);
+      padding: 5px 7px;
+      border: 1px solid #D5CCC0;
       border-radius: 999px;
-      background: #FCFAF7;
+      background: #F9F5EE;
       color: var(--teal);
-      font-size: 9px;
+      font-size: 9.5px;
+      font-weight: 700;
       line-height: 1.4;
       letter-spacing: -0.045em;
       white-space: nowrap;
     }
 
     .author-phrase {
-      margin: 12px 0 0;
+      margin: 13px 0 0;
       color: var(--ink);
       font-style: italic;
       font-weight: 700;
@@ -279,7 +312,7 @@
       gap: 7px;
       color: var(--teal);
       font-weight: 700;
-      font-size: 10px;
+      font-size: 10.5px;
       letter-spacing: 0.04em;
       white-space: nowrap;
     }
@@ -331,16 +364,16 @@
       gap: 7px;
       margin: 0;
       padding: 8px 14px;
-      border: 1px solid rgba(27, 94, 99, 0.28);
+      border: 1px solid rgba(27, 94, 99, 0.3);
       border-radius: 10px;
       background: var(--teal-soft);
       color: var(--teal);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 700;
     }
 
     .hero-target span {
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .hero-copy {
@@ -373,7 +406,7 @@
       padding: 9px 0;
       border-bottom: 1px solid var(--coral);
       color: var(--coral);
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 700;
       transition: gap 0.2s ease;
     }
@@ -382,24 +415,9 @@
       gap: 16px;
     }
 
-    /* 출판물 하단 Running Footer */
-    .running-footer {
-      width: min(1160px, calc(100% - 64px));
-      margin: 34px auto 0;
-      padding-top: 14px;
-      border-top: 1px solid rgba(24, 26, 31, 0.11);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: var(--slate);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-    }
-
     /* 공통 섹션 스타일 */
     section {
-      padding: 72px 0 34px;
+      padding: 72px 0 44px;
       border-top: 1px solid #DCD3C7;
     }
 
@@ -412,7 +430,7 @@
 
     .section-kicker {
       color: var(--teal);
-      font-size: 12px;
+      font-size: 12.5px;
       letter-spacing: 0.08em;
       font-weight: 700;
     }
@@ -433,7 +451,7 @@
       gap: 13px;
       margin: 0 0 18px;
       color: var(--teal);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       letter-spacing: 0.08em;
     }
@@ -455,7 +473,7 @@
     }
 
     .spread-left-page {
-      padding: 36px 40px 36px 36px;
+      padding: 36px 40px 24px 36px;
       min-width: 0;
       display: flex;
       flex-direction: column;
@@ -463,7 +481,7 @@
     }
 
     .spread-right-page {
-      padding: 36px 36px 36px 42px;
+      padding: 36px 36px 24px 42px;
       min-width: 0;
       display: flex;
       flex-direction: column;
@@ -483,7 +501,7 @@
 
     .spread-page-item {
       min-width: 0;
-      padding: 34px 36px;
+      padding: 34px 36px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -529,24 +547,26 @@
       z-index: 2;
       padding: 5px 9px;
       border-radius: 8px;
-      background: rgba(24, 26, 31, 0.86);
+      background: rgba(24, 26, 31, 0.88);
       color: #fff;
-      font-size: 9px;
+      font-size: 9.5px;
       font-weight: 700;
       letter-spacing: 0.13em;
     }
 
+    /* 가독성 강화된 해시태그, 본문, 인용구, 칩 스타일 */
     .project-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px 12px;
+      gap: 7px 12px;
       margin: 14px 0 0;
-      padding: 10px 14px;
-      border: 1px solid var(--line);
+      padding: 11px 15px;
+      border: 1px solid #D8CFC2;
       border-radius: 10px;
-      background: #F9F6F0;
-      color: var(--slate);
-      font-size: 10.5px;
+      background: #F7F3EB;
+      color: #1B5E63;
+      font-size: 12px;
+      font-weight: 700;
       line-height: 1.65;
     }
 
@@ -564,7 +584,7 @@
 
     .project-type {
       color: var(--teal);
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.06em;
     }
@@ -572,8 +592,9 @@
     .project-number {
       color: var(--coral);
       font-style: italic;
-      font-size: 19px;
+      font-size: 15px;
       font-weight: 700;
+      letter-spacing: 0.06em;
     }
 
     h3 {
@@ -592,52 +613,58 @@
       display: inline-flex;
       align-self: flex-start;
       margin: 0 0 15px;
-      padding: 5px 11px;
+      padding: 6px 12px;
       background: var(--teal-soft);
       border-radius: 10px;
       color: var(--teal);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
     }
 
     .project-desc {
       margin: 0;
-      color: var(--slate);
-      font-size: 14px;
+      color: #1E2026;
+      font-size: 15px;
+      font-weight: 500;
       line-height: 1.85;
     }
 
     .featured-quote {
       margin: 18px 0 0;
-      padding: 10px 0 10px 15px;
-      border-left: 2px solid var(--coral);
-      color: var(--ink);
-      font-size: 13.5px;
+      padding: 12px 14px 12px 16px;
+      border-left: 3px solid var(--coral);
+      background: #FAF6EF;
+      border-radius: 0 8px 8px 0;
+      color: #181A1F;
+      font-size: 14.5px;
+      font-weight: 700;
       line-height: 1.8;
     }
 
     .featured-quote cite {
       display: block;
-      margin-top: 4px;
-      color: var(--slate);
-      font-size: 11px;
+      margin-top: 6px;
+      color: #2C3038;
+      font-size: 12.5px;
+      font-weight: 700;
       font-style: normal;
     }
 
     .project-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 16px;
+      gap: 8px;
+      margin-top: 18px;
     }
 
     .chip {
-      padding: 4px 10px;
-      border: 1px solid var(--line);
+      padding: 5px 12px;
+      border: 1px solid #CFC6B8;
       border-radius: 999px;
-      background: #FCFAF7;
-      color: var(--slate);
-      font-size: 11px;
+      background: #F9F5EE;
+      color: #181A1F;
+      font-size: 12.5px;
+      font-weight: 700;
     }
 
     .detail-open {
@@ -651,7 +678,7 @@
       border-bottom: 1px solid var(--coral);
       background: none;
       color: var(--coral);
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 700;
       cursor: pointer;
       transition: gap 0.2s ease;
@@ -663,7 +690,7 @@
 
     /* CHAPTER 02: About Open Book */
     .about-page {
-      padding: 42px 48px;
+      padding: 42px 48px 64px;
     }
 
     .essay-copy {
@@ -673,7 +700,7 @@
       column-gap: 76px;
       row-gap: 18px;
       align-items: start;
-      color: var(--slate);
+      color: #1E2026;
       font-size: 14.5px;
       line-height: 1.92;
     }
@@ -688,7 +715,7 @@
       margin-bottom: 12px;
       border-bottom: 1px solid var(--line);
       color: var(--teal);
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 700;
       letter-spacing: 0.15em;
     }
@@ -713,8 +740,10 @@
 
     .essay-section p {
       margin: 0;
-      font-size: 14px;
+      font-size: 14.5px;
+      font-weight: 500;
       line-height: 1.9;
+      color: #1E2026;
     }
 
     .essay-opening::first-letter {
@@ -747,7 +776,7 @@
       padding-bottom: 10px;
       border-bottom: 1px solid #DCD5CA;
       color: var(--teal);
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.16em;
     }
@@ -758,28 +787,30 @@
 
     .education-item {
       display: grid;
-      grid-template-columns: 140px 1fr;
+      grid-template-columns: 145px 1fr;
       gap: 12px;
       padding: 15px 0;
       border-bottom: 1px solid var(--line);
     }
 
     .education-date {
-      color: var(--slate);
-      font-size: 12px;
+      color: #2C3038;
+      font-size: 12.5px;
+      font-weight: 700;
     }
 
     .education-item strong {
       display: block;
       color: var(--ink);
-      font-size: 14px;
+      font-size: 14.5px;
     }
 
     .education-item div span {
       display: block;
       margin-top: 2px;
-      color: var(--slate);
-      font-size: 13px;
+      color: #2C3038;
+      font-size: 13.5px;
+      font-weight: 500;
     }
 
     .skill-groups {
@@ -800,20 +831,22 @@
       display: block;
       margin-bottom: 5px;
       color: var(--teal);
-      font-size: 9.5px;
+      font-size: 10px;
       letter-spacing: 0.1em;
     }
 
     .skill-group span {
       display: block;
-      color: var(--slate);
-      font-size: 12.5px;
+      color: #1E2026;
+      font-size: 13px;
+      font-weight: 500;
       line-height: 1.65;
     }
 
     .skill-group em {
-      color: var(--slate);
-      font-size: 11px;
+      color: #2C3038;
+      font-size: 11.5px;
+      font-weight: 700;
       font-style: normal;
     }
 
@@ -831,24 +864,26 @@
 
     .creative-entry b {
       color: var(--teal);
-      font-size: 9.5px;
+      font-size: 10px;
       letter-spacing: 0.1em;
     }
 
     .creative-entry span {
-      color: var(--slate);
-      font-size: 12.5px;
+      color: #1E2026;
+      font-size: 13px;
+      font-weight: 600;
     }
 
     /* CHAPTER 03: Epilogue & Contact */
     #contact {
-      padding: 96px 0 34px;
+      padding: 96px 0 44px;
     }
 
     .contact-card {
+      position: relative;
       width: min(760px, 100%);
       margin: 0 auto;
-      padding: 48px;
+      padding: 48px 48px 66px;
       border-radius: 20px;
       border: 1px solid #D5DED8;
       background: linear-gradient(90deg, #F1F5F1, #E8F0EC);
@@ -868,8 +903,9 @@
     }
 
     .contact-card p {
-      color: var(--slate);
-      font-size: 14.5px;
+      color: #2C3038;
+      font-size: 15px;
+      font-weight: 500;
       margin: 14px 0 0;
     }
 
@@ -886,7 +922,7 @@
       gap: 10px;
       border-bottom: 1px solid var(--teal);
       padding: 8px 0;
-      font-size: 15.5px;
+      font-size: 16px;
       font-weight: 700;
       color: var(--teal);
       white-space: nowrap;
@@ -898,7 +934,7 @@
       background: #fff;
       color: var(--teal);
       padding: 10px 16px;
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
     }
@@ -910,8 +946,15 @@
     .copy-feedback {
       min-height: 18px;
       color: var(--teal);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
+    }
+
+    .contact-card .book-page-num {
+      left: 50%;
+      right: auto;
+      transform: translateX(-50%);
+      bottom: 20px;
     }
 
     /* 상세 보기 모달 (Open Book Drawer) */
@@ -968,7 +1011,7 @@
     .drawer-header .drawer-kicker {
       font-style: italic;
       font-weight: 700;
-      font-size: 13px;
+      font-size: 13.5px;
       letter-spacing: 0.1em;
       color: var(--coral);
     }
@@ -1024,12 +1067,12 @@
       margin: 0;
       padding: 12px;
       background: #FFFDF8;
-      font-size: 11px;
+      font-size: 11.5px;
     }
 
     .drawer-spread-right .drawer-kicker {
       color: var(--teal);
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.12em;
     }
@@ -1046,14 +1089,14 @@
       padding: 0 0 18px;
       color: var(--ink);
       font-weight: 700;
-      font-size: 15px;
+      font-size: 15.5px;
       line-height: 1.85;
       border-bottom: 1px solid #E7DFD4;
     }
 
     .drawer-content .detail-content {
-      color: var(--slate);
-      font-size: 14.5px;
+      color: #1E2026;
+      font-size: 15px;
       line-height: 1.9;
     }
 
@@ -1062,7 +1105,7 @@
       padding-bottom: 8px;
       border-bottom: 1px solid #E5DDD1;
       color: var(--teal);
-      font-size: 16px;
+      font-size: 16.5px;
     }
 
     .drawer-content .detail-content h4:first-child {
@@ -1140,16 +1183,18 @@
     }
 
     .drawer-page-count {
-      color: var(--slate);
-      font-size: 12px;
+      color: #2C3038;
+      font-size: 12.5px;
+      font-weight: 700;
     }
 
     footer.colophon {
       padding: 26px 0 38px;
-      margin-top: 24px;
+      margin-top: 16px;
       border-top: 1px solid var(--line);
-      color: var(--slate);
-      font-size: 11px;
+      color: #2C3038;
+      font-size: 11.5px;
+      font-weight: 700;
       letter-spacing: 0.06em;
       display: flex;
       justify-content: space-between;
@@ -1158,7 +1203,7 @@
     /* 태블릿 & 모바일 반응형 */
     @media (max-width: 900px) {
       .hero {
-        padding: 40px 28px;
+        padding: 40px 28px 56px;
       }
       .hero-art {
         padding-right: 22px;
@@ -1177,38 +1222,51 @@
       }
       .spread-left-page,
       .spread-page-item.left-page {
-        padding: 28px 24px;
+        padding: 28px 24px 20px;
       }
       .spread-right-page,
       .spread-page-item.right-page {
-        padding: 28px 24px;
+        padding: 28px 24px 20px;
       }
       .essay-copy {
         column-gap: 38px;
       }
       .about-page {
-        padding: 34px 28px;
+        padding: 34px 28px 56px;
       }
     }
 
     @media (max-width: 768px) {
-      .wrap,
-      .running-footer {
+      .wrap {
         width: min(100% - 36px, 600px);
+      }
+
+      .nav-links {
+        gap: 24px;
+        font-size: 11px;
       }
 
       .book-spread {
         background: #FFFDF8;
+        padding-bottom: 48px;
       }
 
       .book-spread::after {
         display: none;
       }
 
+      .book-page-num.left {
+        left: 22px;
+      }
+
+      .book-page-num.right {
+        right: 22px;
+      }
+
       .hero {
         width: min(100% - 36px, 600px);
-        margin: 24px auto 24px;
-        padding: 28px 22px 30px;
+        margin: 24px auto 32px;
+        padding: 28px 22px 50px;
         grid-template-columns: 1fr;
         gap: 26px;
       }
@@ -1260,11 +1318,11 @@
 
       .spread-right-page,
       .spread-page-item.right-page {
-        padding: 24px 22px;
+        padding: 24px 22px 16px;
       }
 
       .about-page {
-        padding: 26px 22px;
+        padding: 26px 22px 50px;
       }
 
       .essay-copy {
@@ -1289,11 +1347,11 @@
       }
 
       #contact {
-        padding: 68px 0 24px;
+        padding: 68px 0 32px;
       }
 
       .contact-card {
-        padding: 32px 22px;
+        padding: 32px 22px 56px;
       }
 
       .project-drawer {
@@ -1320,7 +1378,6 @@
         overflow: visible;
       }
 
-      .running-footer,
       footer.colophon {
         flex-direction: column;
         gap: 6px;
@@ -1343,7 +1400,7 @@
   </header>
 
   <main id="top">
-    <!-- PAGE 01: HERO OPEN BOOK SPREAD -->
+    <!-- PAGE 01–02: HERO OPEN BOOK SPREAD -->
     <div class="book-spread hero">
       <aside class="hero-art author-card" aria-label="작가 윤지희 소개">
         <div class="author-card-top">
@@ -1390,14 +1447,12 @@
           <a class="hero-feature-link" href="#featured-project">대표작 · 디비전 영화제 보기 <span aria-hidden="true">↓</span></a>
         </div>
       </div>
+
+      <span class="book-page-num left">01</span>
+      <span class="book-page-num right">02</span>
     </div>
 
-    <div class="running-footer" aria-label="페이지 1">
-      <span>YUN JIHEE · CHARACTER IP ARCHIVE</span>
-      <span>PAGE 01 / 04</span>
-    </div>
-
-    <!-- PAGE 02: CHAPTER 01 SELECTED WORKS (3 OPEN BOOK SPREADS) -->
+    <!-- PAGE 03–08: CHAPTER 01 SELECTED WORKS (3 OPEN BOOK SPREADS) -->
     <section id="works">
       <div class="wrap">
         <div class="section-head">
@@ -1409,7 +1464,7 @@
 
         <div class="featured-label">FEATURED WORK · SPREAD 01</div>
 
-        <!-- 펼침면 1: 대표작 01 디비전 영화제 -->
+        <!-- 펼침면 1 (p. 03 - 04): 대표작 01 디비전 영화제 -->
         <article class="book-spread featured-spread project" id="featured-project">
           <div class="spread-left-page">
             <div class="project-visual">
@@ -1426,7 +1481,7 @@
           <div class="spread-right-page">
             <div class="project-top">
               <span class="project-type">STORY DEVELOPMENT</span>
-              <span class="project-number">p. 01</span>
+              <span class="project-number">SCENE 01</span>
             </div>
             <h3>디비전 영화제</h3>
             <div class="role">스토리 구성 · 메인 각본 집필</div>
@@ -1456,11 +1511,14 @@
             </template>
             <button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
           </div>
+
+          <span class="book-page-num left">03</span>
+          <span class="book-page-num right">04</span>
         </article>
 
         <div class="grid-label">SELECTED PROJECTS · SPREAD 02 — 03</div>
 
-        <!-- 펼침면 2: 02 아바타 소개팅 (좌측 페이지) & 03 EcoShot (우측 페이지) -->
+        <!-- 펼침면 2 (p. 05 - 06): 02 아바타 소개팅 & 03 EcoShot -->
         <div class="book-spread project-spread-pair">
           <article class="spread-page-item left-page project">
             <div>
@@ -1475,7 +1533,7 @@
               </div>
               <div class="project-top">
                 <span class="project-type">CONTENT PLANNING</span>
-                <span class="project-number">p. 02</span>
+                <span class="project-number">SCENE 02</span>
               </div>
               <h3>아바타 소개팅</h3>
               <div class="role">콘텐츠 기획 · 참여자 섭외 · 출연</div>
@@ -1517,7 +1575,7 @@
               </div>
               <div class="project-top">
                 <span class="project-type">BRAND STRATEGY &amp; UI/UX DESIGN</span>
-                <span class="project-number">p. 03</span>
+                <span class="project-number">SCENE 03</span>
               </div>
               <h3>EcoShot (에코샷)</h3>
               <div class="role">브랜드 전략 수립 · 서비스 기획 · UI/UX 프로토타이핑</div>
@@ -1564,9 +1622,12 @@
               <button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
             </div>
           </article>
+
+          <span class="book-page-num left">05</span>
+          <span class="book-page-num right">06</span>
         </div>
 
-        <!-- 펼침면 3: 04 디비전 뭐해 브이로그 (좌측 페이지) & 05 다트립 (우측 페이지) -->
+        <!-- 펼침면 3 (p. 07 - 08): 04 디비전 뭐해 브이로그 & 05 다트립 -->
         <div class="book-spread project-spread-pair">
           <article class="spread-page-item left-page project">
             <div>
@@ -1580,7 +1641,7 @@
               </div>
               <div class="project-top">
                 <span class="project-type">CONTENT PRODUCTION</span>
-                <span class="project-number">p. 04</span>
+                <span class="project-number">SCENE 04</span>
               </div>
               <h3>디비전 뭐해 브이로그</h3>
               <div class="role">콘텐츠 기획 · 촬영 · 편집</div>
@@ -1622,7 +1683,7 @@
               </div>
               <div class="project-top">
                 <span class="project-type">ON-CAMERA EXPERIENCE</span>
-                <span class="project-number">p. 05</span>
+                <span class="project-number">SCENE 05</span>
               </div>
               <h3>다트립</h3>
               <div class="role">출연 · 미션 수행 · 현장 리액션</div>
@@ -1651,16 +1712,14 @@
               <button class="detail-open" type="button">상세 내용 보기 <span aria-hidden="true">→</span></button>
             </div>
           </article>
-        </div>
-      </div>
 
-      <div class="running-footer" aria-label="페이지 2">
-        <span>YUN JIHEE · CHARACTER IP ARCHIVE</span>
-        <span>PAGE 02 / 04</span>
+          <span class="book-page-num left">07</span>
+          <span class="book-page-num right">08</span>
+        </div>
       </div>
     </section>
 
-    <!-- PAGE 03: CHAPTER 02 ABOUT OPEN BOOK SPREAD -->
+    <!-- PAGE 09–10: CHAPTER 02 ABOUT OPEN BOOK SPREAD -->
     <section id="about">
       <div class="wrap">
         <div class="section-head">
@@ -1726,16 +1785,14 @@
               </div>
             </div>
           </div>
-        </div>
-      </div>
 
-      <div class="running-footer" aria-label="페이지 3">
-        <span>YUN JIHEE · CHARACTER IP ARCHIVE</span>
-        <span>PAGE 03 / 04</span>
+          <span class="book-page-num left">09</span>
+          <span class="book-page-num right">10</span>
+        </div>
       </div>
     </section>
 
-    <!-- PAGE 04: CHAPTER 03 EPILOGUE & CONTACT -->
+    <!-- PAGE 11: CHAPTER 03 EPILOGUE & CONTACT -->
     <section id="contact">
       <div class="wrap">
         <div class="contact-card">
@@ -1749,12 +1806,9 @@
             <button class="copy-email" type="button" data-copy-email="as0377599@naver.com">이메일 주소 복사하기</button>
             <span class="copy-feedback" aria-live="polite"></span>
           </div>
-        </div>
-      </div>
 
-      <div class="running-footer" aria-label="페이지 4">
-        <span>YUN JIHEE · CHARACTER IP ARCHIVE</span>
-        <span>PAGE 04 / 04</span>
+          <span class="book-page-num">11 · EPILOGUE</span>
+        </div>
       </div>
     </section>
   </main>
@@ -1763,7 +1817,7 @@
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
   <aside class="project-drawer" id="projectDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
     <div class="drawer-header">
-      <span class="drawer-kicker" id="drawerArchiveLabel">BOOK ARCHIVE · p. 01</span>
+      <span class="drawer-kicker" id="drawerArchiveLabel">BOOK ARCHIVE · SCENE 01</span>
       <button class="drawer-close" type="button" aria-label="상세 패널 닫기">×</button>
     </div>
     <div class="drawer-content">
@@ -1865,11 +1919,11 @@
         current = index;
         if (button) last = button;
 
-        const pageNo = card.querySelector('.project-number')?.textContent || 'p. 01';
+        const sceneNo = card.querySelector('.project-number')?.textContent || 'SCENE 01';
         const projType = card.querySelector('.project-type')?.textContent || 'SELECTED WORK';
 
-        archiveLabel.textContent = 'BOOK ARCHIVE · ' + pageNo;
-        kick.textContent = pageNo + ' / ' + projType;
+        archiveLabel.textContent = 'BOOK ARCHIVE · ' + sceneNo;
+        kick.textContent = sceneNo + ' / ' + projType;
         title.textContent = card.querySelector('h3')?.textContent || '';
 
         body.innerHTML = '<p class="drawer-summary"></p>' + template.innerHTML;
