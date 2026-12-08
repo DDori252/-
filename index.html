@@ -64,18 +64,22 @@
       margin: 0 auto;
     }
 
-  .reading-progress {
+ .reading-progress {
       position: fixed;
-      z-index: 2147483647;
+      z-index: 99999;
       top: 0;
       left: 0;
-      right: 0;
       width: 100%;
       height: 4px;
       background: rgba(228, 220, 207, 0.45);
       pointer-events: none;
-      transform: translate3d(0, 0, 0);
-      will-change: transform;
+    }
+
+    .reading-progress span {
+      display: block;
+      width: 0%;
+      height: 100%;
+      background: var(--coral);
     }
 
     .reading-progress span {
@@ -1845,31 +1849,26 @@
   <script>
 (function () {
       const bar = document.getElementById('readingProgress');
-      let ticking = false;
+      let lastWidth = '';
 
-      function update() {
+      function loop() {
         const scrollTop = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
         const docHeight = Math.max(
           document.body.scrollHeight,
           document.documentElement.scrollHeight
         );
         const max = docHeight - window.innerHeight;
-        const ratio = max > 0 ? Math.min(1, Math.max(0, scrollTop / max)) : 0;
-        bar.style.transform = 'scaleX(' + ratio + ')';
-        ticking = false;
-      }
+        const pct = max > 0 ? Math.min(100, Math.max(0, (scrollTop / max) * 100)) : 0;
+        const nextWidth = pct.toFixed(2) + '%';
 
-      function onScroll() {
-        if (!ticking) {
-          window.requestAnimationFrame(update);
-          ticking = true;
+        if (nextWidth !== lastWidth) {
+          bar.style.width = nextWidth;
+          lastWidth = nextWidth;
         }
+        window.requestAnimationFrame(loop);
       }
 
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll, { passive: true });
-      window.addEventListener('load', update);
-      update();
+      window.requestAnimationFrame(loop);
     })();
     document.querySelectorAll('[data-copy-email]').forEach(function (button) {
       button.addEventListener('click', async function () {
